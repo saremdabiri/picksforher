@@ -24,7 +24,7 @@
   {
    "title": "The one she's asking for: LANEIGE Lip Sleeping Mask",
    "product": "laneige-lip-sleeping-mask",
-   "text": "The overnight lip mask that took over TikTok, in a small tub that fits any stocking. She puts it on before bed and wakes up with soft lips.\n\n**Best for:** every teen girl on your list; it's the safest beauty stocking stuffer there is. Shipped and sold by Amazon.com, rated by nearly 38,000 buyers. In stock with Add to Cart and rated 4.6 stars or higher when checked on November 26, 2026.\n\n**Skip it if:** she already has three; get the Glowy Balm instead."
+   "text": "The overnight lip mask that took over TikTok, in a small tub that fits any stocking. She puts it on before bed and wakes up with soft lips.\n\n**Best for:** every teen girl on your list; it's the safest beauty stocking stuffer there is. Shipped and sold by Amazon.com, rated by more than 7,000 buyers. In stock with Add to Cart and rated 4.6 stars or higher when checked on November 26, 2026.\n\n**Skip it if:** she already has three; get the Glowy Balm instead."
   },
   {
    "title": "For daytime shine: LANEIGE Lip Glowy Balm",

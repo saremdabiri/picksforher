@@ -29,7 +29,7 @@
   {
    "title": "The one everyone asks for: LANEIGE Lip Sleeping Mask",
    "product": "laneige-lip-sleeping-mask",
-   "text": "The cult overnight lip mask in a little tub. She puts it on before bed and wakes up with soft, smooth lips.\n\n**Best for:** anyone, from a sister to a coworker; it's the safest lip gift there is. 10,000+ bought in the past month, rated by nearly 38,000 buyers, shipped and sold by Amazon.com. In stock with Add to Cart and 4.6 stars when checked on November 27, 2026.\n\n**Skip it if:** she already has it; pick the Glowy Balm or Dior oil instead."
+   "text": "The cult overnight lip mask in a little tub. She puts it on before bed and wakes up with soft, smooth lips.\n\n**Best for:** anyone, from a sister to a coworker; it's the safest lip gift there is. Rated by more than 7,000 buyers, shipped and sold by Amazon.com. In stock with Add to Cart and 4.6 stars when checked on November 27, 2026.\n\n**Skip it if:** she already has it; pick the Glowy Balm or Dior oil instead."
   },
   {
    "title": "The luxe overnight mask: Tatcha Kissu Lip Mask",
@@ -73,7 +73,7 @@
   },
   {
    "q": "Is a LANEIGE lip mask a good gift?",
-   "a": "Yes. The LANEIGE Lip Sleeping Mask is one of the most-bought beauty gifts on Amazon, with 10,000+ bought in the past month and nearly 38,000 reviews. It's a safe gift for almost any woman."
+   "a": "Yes. The LANEIGE Lip Sleeping Mask is one of the best-known beauty gifts on Amazon, rated 4.7 stars with more than 7,000 reviews. It's a safe gift for almost any woman."
   },
   {
    "q": "Where should I buy luxury lip products online?",

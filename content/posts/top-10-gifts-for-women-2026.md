@@ -38,7 +38,7 @@
   {
    "title": "5. The cult beauty favorite: LANEIGE Lip Sleeping Mask",
    "product": "laneige-lip-sleeping-mask",
-   "text": "The overnight lip mask with over 37,000 reviews, one of Amazon's best-selling beauty products. Perfect as a stocking stuffer or an add-on."
+   "text": "The overnight lip mask with over 7,000 reviews on this listing, one of the best-known Amazon beauty buys. Perfect as a stocking stuffer or an add-on."
   },
   {
    "title": "6. For the reader: Kindle Colorsoft",

@@ -38,7 +38,7 @@
   {
    "title": "The stocking stuffer she'll use nightly: LANEIGE Lip Sleeping Mask",
    "product": "laneige-lip-sleeping-mask",
-   "text": "The cult-favorite overnight lip mask, rated 4.6 stars from more than 37,000 reviews and sold by Amazon.com."
+   "text": "The cult-favorite overnight lip mask, rated 4.7 stars from more than 7,000 reviews and sold by Amazon.com."
   },
   {
    "title": "Headphones for school and the bus: Beats Solo 4",
@@ -101,7 +101,7 @@ We chose these from Amazon listings with thousands of reviews, sold by Amazon.co
 | Shark FlexStyle | Hair tool | 14-18 | 4.4 stars |
 | UGG Tazz II | Shoes | 12-18 | 4.7 stars |
 | Sol de Janeiro Cheirosa mist | Fragrance | 12-18 | 4.7 stars |
-| LANEIGE Lip Sleeping Mask | Beauty | 12-18 | 4.6 stars |
+| LANEIGE Lip Sleeping Mask | Beauty | 12-18 | 4.7 stars |
 | Beats Solo 4 | Headphones | 12-18 | 4.6 stars |
 | AirPods 5 | Earbuds | 12-18 | 4.5 stars |
 | Glow Recipe Dew Drops | Skincare | 14-18 | 4.6 stars |

@@ -52,7 +52,7 @@
   {
    "title": "A tiny self-care treat: LANEIGE Lip Sleeping Mask",
    "product": "laneige-lip-sleeping-mask",
-   "text": "The viral overnight lip mask, an easy add-on to any new mom gift basket. Rated 4.6 stars from 37,000+ reviews, 10,000+ bought last month and sold by Amazon.com."
+   "text": "The viral overnight lip mask, an easy add-on to any new mom gift basket. Rated 4.7 stars from 7,000+ reviews and sold by Amazon.com."
   }
  ],
  "faq": [
@@ -105,7 +105,7 @@ Get her something that is only for her. According to the [CDC](https://www.cdc.g
 | Kindle Paperwhite 16GB | Reading during night feeds | 4.6 stars, 24,000+ ratings |
 | YETI Rambler 20 oz | Keeping coffee hot | 4.8 stars, 190,000+ ratings |
 | Sharper Image heated neck wrap | A sore neck and shoulders | 4.4 stars, 12,000+ ratings |
-| LANEIGE Lip Sleeping Mask | A small self-care add-on | 4.6 stars, 37,000+ ratings |
+| LANEIGE Lip Sleeping Mask | A small self-care add-on | 4.7 stars, 7,000+ ratings |
 
 ## What is a good push gift?
 

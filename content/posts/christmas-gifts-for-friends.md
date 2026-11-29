@@ -17,7 +17,7 @@
   {
    "title": "LANEIGE Lip Sleeping Mask: best Christmas gift for friends overall",
    "product": "laneige-lip-sleeping-mask",
-   "text": "The overnight lip mask that went viral and stayed popular, rated 4.6 stars by more than 37,000 Amazon buyers when we checked. It's small, pretty, useful in winter and almost every woman will use it, which is exactly what you want when you're buying for several friends.\n\n**Best for:** best friends, coworkers and anyone you're not sure about.\n\n**Skip it if:** she's already a fan; go with the Cheirosa mist instead."
+   "text": "The overnight lip mask that went viral and stayed popular, rated 4.7 stars by more than 7,000 Amazon buyers when we checked. It's small, pretty, useful in winter and almost every woman will use it, which is exactly what you want when you're buying for several friends.\n\n**Best for:** best friends, coworkers and anyone you're not sure about.\n\n**Skip it if:** she's already a fan; go with the Cheirosa mist instead."
   },
   {
    "title": "Capri Blue Volcano Candle: the friend gift that makes her home smell amazing",
@@ -45,9 +45,9 @@
    "text": "A fresh, herbal mint, eucalyptus and basil candle from NEST in a sage-tinted glass, with a 50 to 60 hour burn, rated 4.3 stars by more than 580 buyers. It's the step-up candle for a close friend, while the Capri Blue jar works for a bigger group.\n\n**Best for:** a best friend with a design-y home."
   },
   {
-   "title": "Burt's Bees Tips and Toes Kit: easy gift for friends and coworkers",
+   "title": "Burt's Bees Classics Gift Set: easy gift for friends and coworkers",
    "product": "burts-bees-tips-and-toes-kit",
-   "text": "Six travel-size hand, foot and lip products in a gift-ready box, rated 4.7 stars by more than 2,600 buyers. It's a simple, useful pick when you need several matching gifts for a friend group, book club or office.\n\n**Best for:** coworkers, Secret Santa and group gifts."
+   "text": "Six Burt's Bees head-to-toe care products, including hand and foot creams, in a giftable tin, rated 4.7 stars by more than 19,000 buyers. It's a simple, useful pick when you need several matching gifts for a friend group, book club or office.\n\n**Best for:** coworkers, Secret Santa and group gifts."
   },
   {
    "title": "grace & stella under eye patches (12 pairs): the self-care stocking stuffer",
@@ -66,7 +66,7 @@
   },
   {
    "q": "What are good Christmas gifts for friends in bulk or for coworkers?",
-   "a": "Choose one item you can buy several of, such as the Burt's Bees Tips and Toes kit, LANEIGE lip masks or grace & stella eye patches. They are universally useful, easy to wrap and don't depend on anyone's taste or size."
+   "a": "Choose one item you can buy several of, such as the Burt's Bees Classics gift set, LANEIGE lip masks or grace & stella eye patches. They are universally useful, easy to wrap and don't depend on anyone's taste or size."
   },
   {
    "q": "Do friends really want gift cards instead?",
@@ -94,13 +94,13 @@ We picked these from Amazon ratings, review counts and what each listing says, c
 
 | Gift | Type | Size needed? | Best for | Rating when checked |
 |---|---|---|---|---|
-| LANEIGE Lip Sleeping Mask | Beauty | No | Best overall | 4.6 stars |
+| LANEIGE Lip Sleeping Mask | Beauty | No | Best overall | 4.7 stars |
 | Capri Blue Volcano Candle | Home | No | Cozy night in | 4.6 stars |
 | Sol de Janeiro Cheirosa mist | Fragrance | No | Trend lovers | 4.7 stars |
 | LEGO Botanicals Mini Orchid | Hobby, decor | No | Friend who has everything | 4.9 stars |
 | Slip silk skinny scrunchies | Self-care | No | Small luxury | 4.7 stars |
 | NEST Wild Mint & Eucalyptus Candle | Home | No | Best friend | 4.7 stars |
-| Burt's Bees Tips and Toes Kit | Personal care | No | Coworkers, bulk | 4.7 stars |
+| Burt's Bees Classics Gift Set | Personal care | No | Coworkers, bulk | 4.7 stars |
 | grace & stella eye patches | Self-care | No | Stocking stuffer | 4.4 stars |
 
 ## What do friends actually want for Christmas?
@@ -113,7 +113,7 @@ Good small gifts for friends are useful, pretty and easy to wrap. The LANEIGE Li
 
 ## What can I give a group of friends or coworkers?
 
-Buy one crowd-pleaser in multiples so nobody feels left out. The Burt's Bees Tips and Toes kit comes boxed and ready, LANEIGE lip masks work for nearly everyone, and the Capri Blue Volcano candle is a safe pick for hostesses and close coworkers. Skip anything personal like perfume or clothing for a group; save those for your best friend.
+Buy one crowd-pleaser in multiples so nobody feels left out. The Burt's Bees Classics gift set comes boxed and ready, LANEIGE lip masks work for nearly everyone, and the Capri Blue Volcano candle is a safe pick for hostesses and close coworkers. Skip anything personal like perfume or clothing for a group; save those for your best friend.
 
 Shopping for the men too? See [white elephant gifts for men](https://picksforhim.com/white-elephant-gifts-for-men/) on Picks for Him. Got a dog-loving or cat-loving friend? Try our [Christmas gifts for dog lovers](/christmas-gifts-for-dog-lovers/) and [Christmas gifts for cat lovers](/christmas-gifts-for-cat-lovers/).
 

@@ -110,7 +110,7 @@ Every pick below was checked on Amazon on the date shown on this page: in stock 
 
 | Stocking stuffer | Type | Best for | Rating when checked |
 |---|---|---|---|
-| LANEIGE Lip Sleeping Mask | Beauty | Everyone | 4.6 stars |
+| LANEIGE Lip Sleeping Mask | Beauty | Everyone | 4.7 stars |
 | Sol de Janeiro Cheirosa mist | Fragrance | Scent lovers | 4.7 stars |
 | Summer Fridays Lip Butter Balm | Beauty | Trend-savvy women | 4.7 stars |
 | Clinique Black Honey | Beauty | A classic, any age | 4.5 stars |
@@ -126,7 +126,7 @@ The best stocking stuffers for women are small things she'll use every day and w
 
 ## What are good beauty stocking stuffers for women?
 
-Stick to products with a big following that she'll finish and rebuy. The LANEIGE Lip Sleeping Mask has more than 37,000 ratings on Amazon, the Sol de Janeiro Cheirosa mist more than 54,000, and Clinique Black Honey has been a cult shade for decades. Not sure of her shade or scent? A lip balm or a box of eye patches is the safest beauty pick. Shopping for your wife? See [Christmas gifts for wife](/christmas-gifts-for-wife/).
+Stick to products with a big following that she'll finish and rebuy. The LANEIGE Lip Sleeping Mask has more than 7,000 ratings on Amazon, the Sol de Janeiro Cheirosa mist more than 54,000, and Clinique Black Honey has been a cult shade for decades. Not sure of her shade or scent? A lip balm or a box of eye patches is the safest beauty pick. Shopping for your wife? See [Christmas gifts for wife](/christmas-gifts-for-wife/).
 
 
 ## How to choose stocking stuffers for her

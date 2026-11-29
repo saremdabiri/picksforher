@@ -53,7 +53,7 @@
   {
    "title": "The stocking stuffer she'll finish: LANEIGE Lip Sleeping Mask",
    "product": "laneige-lip-sleeping-mask",
-   "text": "The cult overnight lip mask with 37,000+ reviews. Small, useful and used up by spring, which is exactly the point.\n\n**Best for:** a stocking or an add-on to a bigger gift. Rated 4.6 stars."
+   "text": "The cult overnight lip mask with 7,000+ reviews. Small, useful and used up by spring, which is exactly the point.\n\n**Best for:** a stocking or an add-on to a bigger gift. Rated 4.6 stars."
   }
  ],
  "faq": [
@@ -100,7 +100,7 @@ We chose these from Amazon listings rated 4.4 stars or higher with hundreds or t
 | TheraGun Mini (3rd Gen) | Massage gun | Mid-size gift | Tired shoulders | 4.6 stars |
 | NEST Holiday 3-wick candle | Candle | Small gift | Holiday mood | 4.6 stars |
 | Sharper Image heated wrap | Heated wrap | Small gift | Cold evenings | 4.4 stars |
-| LANEIGE Lip Sleeping Mask | Lip care | Stocking stuffer | Add-on gift | 4.6 stars |
+| LANEIGE Lip Sleeping Mask | Lip care | Stocking stuffer | Add-on gift | 4.7 stars |
 
 ## What does a wife really mean when she says she wants nothing?
 

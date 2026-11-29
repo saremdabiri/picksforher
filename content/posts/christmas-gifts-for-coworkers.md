@@ -22,7 +22,7 @@
   {
    "title": "LANEIGE Lip Sleeping Mask: the small luxury every coworker will use",
    "product": "laneige-lip-sleeping-mask",
-   "text": "The viral overnight lip mask, sold by Amazon and rated 4.6 stars by more than 37,000 buyers. It looks more expensive than it is, fits in a desk drawer or stocking, and works for every age on the team.\n\n**Best for:** small Christmas gifts for coworkers and women coworkers in your inner circle.\n\n**Skip it if:** you need a gender-neutral gift for a mixed team; the YETI or Burt's Bees set works for everyone."
+   "text": "The viral overnight lip mask, sold by Amazon and rated 4.7 stars by more than 7,000 buyers. It looks more expensive than it is, fits in a desk drawer or stocking, and works for every age on the team.\n\n**Best for:** small Christmas gifts for coworkers and women coworkers in your inner circle.\n\n**Skip it if:** you need a gender-neutral gift for a mixed team; the YETI or Burt's Bees set works for everyone."
   },
   {
    "title": "YETI Rambler 20 oz Tumbler: best gift for a close coworker or work bestie",
@@ -30,9 +30,9 @@
    "text": "The insulated stainless tumbler that keeps morning coffee hot through the first meeting, rated 4.8 stars by more than 104,000 buyers. It's the step-up pick when you want to thank one coworker who covered for you all year, and it works for men and women.\n\n**Best for:** a work bestie, a desk neighbor, or a gift from the team to a manager.\n\n**Skip it if:** your office set a tight gift limit; pick a lip mask or hand cream set instead."
   },
   {
-   "title": "Burt's Bees Tips and Toes Kit: best for buying in bulk",
+   "title": "Burt's Bees Classics Gift Set: best for buying in bulk",
    "product": "burts-bees-tips-and-toes-kit",
-   "text": "Six travel-size hand, foot and lip products in a gift box, sold by Amazon and rated 4.7 stars by more than 2,600 buyers. It's the answer if you searched for christmas gifts for coworkers in bulk: one listing, identical boxes, nobody feels left out.\n\n**Best for:** whole-team gifts, group gifts and Secret Santa.\n\n**Skip it if:** you already picked the Hand Repair set; don't give the same person both."
+   "text": "Six Burt's Bees head-to-toe care products, including hand and foot creams, in a giftable tin, sold by Amazon and rated 4.7 stars by more than 19,000 buyers. It's the answer if you searched for christmas gifts for coworkers in bulk: one listing, identical tins, nobody feels left out.\n\n**Best for:** whole-team gifts, group gifts and Secret Santa.\n\n**Skip it if:** you already picked the Hand Repair set; don't give the same person both."
   },
   {
    "title": "Body Restore Shower Steamers: the self-care gift for a stressed team",
@@ -62,7 +62,7 @@
   },
   {
    "q": "What can I buy coworkers in bulk for Christmas?",
-   "a": "Buy one crowd-pleaser in multiples so every gift matches: the Burt's Bees Tips and Toes Kit, LANEIGE lip masks or the Burt's Bees Hand Repair set are all boxed and gift-ready. A box of shower steamers can also be split into small bags for a big team."
+   "a": "Buy one crowd-pleaser in multiples so every gift matches: the Burt's Bees Classics Gift Set, LANEIGE lip masks or the Burt's Bees Hand Repair set are all boxed and gift-ready. A box of shower steamers can also be split into small bags for a big team."
   },
   {
    "q": "Should you buy your boss a Christmas gift?",
@@ -99,9 +99,9 @@ We picked these from Amazon ratings, review counts and what each listing says, c
 | Gift | Type | Good in bulk? | Best for | Rating when checked |
 |---|---|---|---|---|
 | Burt's Bees Hand Repair Gift Set | Hand care | Yes | Best overall | 4.7 stars |
-| LANEIGE Lip Sleeping Mask | Beauty | Yes | Small luxury | 4.6 stars |
+| LANEIGE Lip Sleeping Mask | Beauty | Yes | Small luxury | 4.7 stars |
 | YETI Rambler 20 oz Tumbler | Drinkware | Sometimes | Work bestie, manager | 4.8 stars |
-| Burt's Bees Tips and Toes Kit | Personal care | Yes | Whole team | 4.7 stars |
+| Burt's Bees Classics Gift Set | Personal care | Yes | Whole team | 4.7 stars |
 | Body Restore Shower Steamers | Self-care | Yes, split the box | Stressed team | 4.5 stars |
 | Capri Blue Volcano Candle | Home | No | Group gift for boss | 4.6 stars |
 | LEGO Botanicals Mini Orchid | Desk decor | Sometimes | Coworker who has everything | 4.8 stars |
@@ -113,7 +113,7 @@ An appropriate Christmas gift for a coworker is simple, moderately priced and no
 
 ## How do I buy Christmas gifts for a whole office?
 
-Pick one gift you can buy in identical multiples so nobody compares. Boxed sets like the Burt's Bees Tips and Toes Kit or the Hand Repair set arrive gift-ready, and lip masks or eye patches slip into small bags with a handwritten tag. If your team has a spending limit or a Secret Santa, follow it; if not, keep everyone's gift the same to avoid awkwardness.
+Pick one gift you can buy in identical multiples so nobody compares. Boxed sets like the Burt's Bees Classics Gift Set or the Hand Repair set arrive gift-ready, and lip masks or eye patches slip into small bags with a handwritten tag. If your team has a spending limit or a Secret Santa, follow it; if not, keep everyone's gift the same to avoid awkwardness.
 
 ## Should I get my boss a Christmas gift?
 

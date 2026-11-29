@@ -22,7 +22,7 @@
   {
    "title": "LANEIGE Lip Sleeping Mask: the most-wanted lip product",
    "product": "laneige-lip-sleeping-mask",
-   "text": "The overnight berry lip mask that teens put on every wish list. A tiny jar that feels like a real beauty-counter gift. Rated 4.6 stars by more than 37,000 buyers, with 10,000+ bought in the past month, shipped and sold by Amazon.com.\n\n**Best for:** a stocking stuffer she'll use every night.\n\n**Skip it if:** she prefers a glossy balm; see Summer Fridays below."
+   "text": "The overnight berry lip mask that teens put on every wish list. A tiny jar that feels like a real beauty-counter gift. Rated 4.7 stars by more than 7,000 buyers, shipped and sold by Amazon.com.\n\n**Best for:** a stocking stuffer she'll use every night.\n\n**Skip it if:** she prefers a glossy balm; see Summer Fridays below."
   },
   {
    "title": "TATCHA The Dewy Skin Cream: the luxury upgrade",
@@ -92,7 +92,7 @@ Every pick below is rated 4.3 stars or higher on Amazon and sold by the brand or
 | Gift | Type | Best for | Rating |
 |---|---|---|---|
 | Summer Fridays Jet Lag Essentials | Mini set | The viral brand | 4.7 stars |
-| LANEIGE Lip Sleeping Mask | Lip mask | Stocking stuffer | 4.6 stars |
+| LANEIGE Lip Sleeping Mask | Lip mask | Stocking stuffer | 4.7 stars |
 | TATCHA The Dewy Skin Cream | Moisturizer | Luxury pick | 4.6 stars |
 | Glow Recipe Dew Drops | Serum | Dewy glow | 4.6 stars |
 | Summer Fridays Lip Butter Balm | Lip balm | Secret Santa | 4.7 stars |

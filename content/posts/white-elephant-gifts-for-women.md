@@ -35,9 +35,9 @@
    "text": "A pair of battery-powered grinders with **one-hand operation**, **5 coarseness levels** and a **built-in LED light** so you can see how much you're adding. It's the kitchen gift people don't buy themselves. It has **4.4 stars from more than 9,900 ratings** when we checked. It takes 4 AAA batteries per the listing, which aren't included, so tape a pack to the box.\n\n**Best for:** the friend who hosts dinner. **Skip it if:** you want something funny."
   },
   {
-   "title": "Burt's Bees Tips and Toes kit: the safe, everyone-likes-it pick",
+   "title": "Burt's Bees Classics gift set: the safe, everyone-likes-it pick",
    "product": "burts-bees-tips-and-toes-kit",
-   "text": "Six travel-size products in one gift box: **foot cream, two hand creams, hand salve, cuticle cream and lip balm**. It's small, easy to wrap and useful in a dry winter. It has **4.7 stars from more than 5,800 ratings** when we checked.\n\n**Best for:** large office exchanges where you don't know who'll open it. **Skip it if:** someone in the group avoids scented products."
+   "text": "Six Burt's Bees head-to-toe care products in a giftable tin, **including hand and foot creams**. It's small, easy to wrap and useful in a dry winter. It has **4.7 stars from more than 19,000 ratings** when we checked.\n\n**Best for:** large office exchanges where you don't know who'll open it. **Skip it if:** someone in the group avoids scented products."
   },
   {
    "title": "grace & stella under eye patches (12 pairs): the self-care steal",
@@ -98,7 +98,7 @@ Shopping for a mixed group? See our [white elephant gifts for men](https://picks
 | Sharper Image heated neck wrap | Cozy | 4.4 stars, 12,300+ | Desk workers |
 | Fiosnow blanket hoodie | Cozy | 4.7 stars, 1,600+ | Laughs + comfort |
 | ioion electric grinder set | Kitchen | 4.4 stars, 9,900+ | Home cooks |
-| Burt's Bees Tips and Toes kit | Self-care | 4.7 stars, 5,800+ | Big office exchanges |
+| Burt's Bees Classics gift set | Self-care | 4.7 stars, 19,000+ | Big office exchanges |
 | grace & stella eye patches | Self-care | 4.4 stars, 50,700+ | Girls' night |
 | The Screaming Goat | Funny | 4.7 stars, 43,000+ | Groups that like a laugh |
 | Positive pickle jar | Funny + sweet | 4.6 stars, 2,000+ | Low spending limit |
