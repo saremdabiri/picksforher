@@ -4,7 +4,7 @@
   "tagline": "The best gifts for women, wives and girlfriends: Christmas, birthday and anniversary ideas she'll actually love",
   "siteUrl": "https://picksforher.com",
   "contactEmail": "",
-  "amazonTag": "amirdabiri-20",
+  "amazonTag": "picksforher-20",
   "pinterestDomainVerify": "edfa7b97f280cee7c0aa581f67dbd5ab",
   "pinterestProfileUrl": "https://www.pinterest.com/saremdabiripicks/",
   "analyticsSnippet": "",
@@ -76,7 +76,7 @@
   "homeTitle": "Picks for Her: Best Gifts for Women, Wives & Girlfriends (2026)",
   "popular": [
     {
-      "label": "Top 10 gifts for women 2026",
+      "label": "Best gifts for women 2026",
       "url": "/top-10-gifts-for-women-2026/"
     },
     {
@@ -111,5 +111,13 @@
       "label": "Luxury gifts for mom",
       "url": "/luxury-gifts-for-mom/"
     }
+  ],
+  "noindexPillars": [
+    "jewelry",
+    "beauty",
+    "fragrance",
+    "fashion",
+    "home",
+    "wellness"
   ]
 }
