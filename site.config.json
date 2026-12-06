@@ -119,5 +119,115 @@
     "fashion",
     "home",
     "wellness"
+  ],
+  "checklistHub": {
+    "slug": "top-10-gifts-for-women-2026",
+    "label": "our best gifts for women"
+  },
+  "checklistGroups": [
+    {
+      "heading": "Partner",
+      "links": [
+        [
+          "christmas-gifts-for-wife",
+          "Wife"
+        ],
+        [
+          "christmas-gifts-for-wife-who-has-everything",
+          "Wife who has everything"
+        ],
+        [
+          "christmas-gifts-for-girlfriend",
+          "Girlfriend"
+        ],
+        [
+          "christmas-gifts-for-fiance",
+          "Fiancée"
+        ]
+      ]
+    },
+    {
+      "heading": "Family and friends",
+      "links": [
+        [
+          "christmas-gifts-for-mom",
+          "Mom"
+        ],
+        [
+          "gifts-for-mom-who-has-everything",
+          "Mom who has everything"
+        ],
+        [
+          "christmas-gifts-for-grandma",
+          "Grandma"
+        ],
+        [
+          "christmas-gifts-for-sister",
+          "Sister"
+        ],
+        [
+          "christmas-gifts-for-boyfriends-mom",
+          "Your boyfriend's mom"
+        ],
+        [
+          "gifts-for-teenage-girls",
+          "Teenage girls"
+        ],
+        [
+          "christmas-gifts-for-friends",
+          "Friends"
+        ],
+        [
+          "christmas-gifts-for-coworkers",
+          "Coworkers"
+        ]
+      ]
+    },
+    {
+      "heading": "By what she's into",
+      "links": [
+        [
+          "cozy-gifts-for-her",
+          "Cozy at home"
+        ],
+        [
+          "gifts-for-women-who-love-to-read",
+          "Reading"
+        ],
+        [
+          "gifts-for-women-who-love-to-cook",
+          "Cooking"
+        ],
+        [
+          "coffee-gifts-for-her",
+          "Coffee"
+        ],
+        [
+          "self-care-gifts-for-women",
+          "Self-care"
+        ],
+        [
+          "gifts-for-women-who-travel",
+          "Travel"
+        ]
+      ]
+    },
+    {
+      "heading": "Small, shared and last-minute",
+      "links": [
+        [
+          "stocking-stuffers-for-women",
+          "Stocking stuffers"
+        ],
+        [
+          "white-elephant-gifts-for-women",
+          "White elephant swaps"
+        ],
+        [
+          "last-minute-christmas-gifts-for-her",
+          "Last-minute gifts"
+        ]
+      ]
+    }
   ]
 }
