@@ -229,5 +229,353 @@
         ]
       ]
     }
-  ]
+  ],
+  "navLinks": [
+    {
+      "label": "Best Gifts for Women",
+      "url": "/top-10-gifts-for-women-2026/"
+    },
+    {
+      "label": "Wife & Partner",
+      "url": "/category/gift-guides/#partner"
+    },
+    {
+      "label": "Mom & Family",
+      "url": "/category/gift-guides/#family"
+    },
+    {
+      "label": "By Interest",
+      "url": "/category/gift-guides/#interest"
+    },
+    {
+      "label": "By Occasion",
+      "url": "/category/gift-guides/#occasion"
+    },
+    {
+      "label": "All Guides",
+      "url": "/category/gift-guides/"
+    }
+  ],
+  "browse": {
+    "pillar": "gift-guides",
+    "intro": "Start with the person, then what she's into. Each guide is written for one kind of reader, so pick the one closest to who you're shopping for. The line under each link says what that guide covers.",
+    "groups": [
+      {
+        "id": "partner",
+        "short": "Wife & partner",
+        "heading": "For your wife, girlfriend or fiancée",
+        "links": [
+          [
+            "christmas-gifts-for-wife",
+            "Christmas gifts for wife"
+          ],
+          [
+            "christmas-gifts-for-wife-who-has-everything",
+            "Wife who has everything"
+          ],
+          [
+            "christmas-gifts-for-wife-first-year-married",
+            "Wife: first Christmas married"
+          ],
+          [
+            "christmas-gifts-for-wife-who-is-a-mom",
+            "Wife who is a mom"
+          ],
+          [
+            "gifts-for-wife",
+            "Gifts for wife, any occasion"
+          ],
+          [
+            "gifts-for-wife-who-wants-nothing",
+            "Wife who says she wants nothing"
+          ],
+          [
+            "romantic-gifts-for-wife",
+            "Romantic gifts for wife"
+          ],
+          [
+            "luxury-gifts-for-wife",
+            "Luxury gifts for wife"
+          ],
+          [
+            "luxury-gifts-for-wife-under-300",
+            "Luxury gifts for wife under 300"
+          ],
+          [
+            "jewelry-gifts-for-wife",
+            "Jewelry for wife"
+          ],
+          [
+            "gifts-for-girlfriend",
+            "Gifts for girlfriend"
+          ],
+          [
+            "christmas-gifts-for-girlfriend",
+            "Christmas gifts for girlfriend"
+          ],
+          [
+            "christmas-gifts-for-fiance",
+            "Christmas gifts for fiancée"
+          ]
+        ]
+      },
+      {
+        "id": "family",
+        "short": "Mom & family",
+        "heading": "For Mom, Grandma, sisters and friends",
+        "links": [
+          [
+            "christmas-gifts-for-mom",
+            "Christmas gifts for Mom"
+          ],
+          [
+            "gifts-for-mom-from-daughter",
+            "Mom, from her daughter"
+          ],
+          [
+            "gifts-for-mom-who-has-everything",
+            "Mom who has everything"
+          ],
+          [
+            "luxury-gifts-for-mom",
+            "Luxury gifts for Mom"
+          ],
+          [
+            "gifts-for-new-moms",
+            "New moms"
+          ],
+          [
+            "christmas-gifts-for-grandma",
+            "Grandma"
+          ],
+          [
+            "christmas-gifts-for-sister",
+            "Sister"
+          ],
+          [
+            "christmas-gifts-for-boyfriends-mom",
+            "Your boyfriend's mom"
+          ],
+          [
+            "christmas-gifts-for-friends",
+            "Friends"
+          ],
+          [
+            "christmas-gifts-for-coworkers",
+            "Coworkers"
+          ]
+        ]
+      },
+      {
+        "id": "age",
+        "short": "By age",
+        "heading": "By age",
+        "links": [
+          [
+            "gifts-for-teenage-girls",
+            "Teenage girls"
+          ],
+          [
+            "christmas-gifts-for-teens",
+            "Christmas gifts for teens"
+          ],
+          [
+            "skincare-gifts-for-teens",
+            "Skincare for teens"
+          ],
+          [
+            "stocking-stuffers-for-teen-girls",
+            "Stocking stuffers for teen girls"
+          ],
+          [
+            "christmas-gifts-for-women-under-25",
+            "Women under 25"
+          ],
+          [
+            "best-gifts-for-women-in-their-20s",
+            "Women in their 20s"
+          ],
+          [
+            "best-gifts-for-women-in-their-30s",
+            "Women in their 30s"
+          ],
+          [
+            "best-gifts-for-women-in-their-40s",
+            "Women in their 40s"
+          ],
+          [
+            "best-gifts-for-women-in-their-50s",
+            "Women in their 50s"
+          ],
+          [
+            "best-gifts-for-women-in-their-60s",
+            "Women in their 60s"
+          ]
+        ]
+      },
+      {
+        "id": "interest",
+        "short": "Food, books & travel",
+        "heading": "By interest: food, books, travel and pets",
+        "links": [
+          [
+            "gifts-for-women-who-love-to-cook",
+            "Cooking"
+          ],
+          [
+            "baking-gifts-for-women",
+            "Baking"
+          ],
+          [
+            "coffee-gifts-for-her",
+            "Coffee"
+          ],
+          [
+            "gifts-for-women-who-love-to-read",
+            "Reading"
+          ],
+          [
+            "gifts-for-women-who-travel",
+            "Travel"
+          ],
+          [
+            "christmas-gifts-for-dog-lovers",
+            "Dog lovers"
+          ],
+          [
+            "christmas-gifts-for-cat-lovers",
+            "Cat lovers"
+          ]
+        ]
+      },
+      {
+        "id": "beauty",
+        "short": "Beauty & self-care",
+        "heading": "By interest: beauty, fragrance and self-care",
+        "links": [
+          [
+            "luxury-skincare-gifts-for-her",
+            "Luxury skincare"
+          ],
+          [
+            "lip-gifts-for-her",
+            "Lip care and color"
+          ],
+          [
+            "beauty-tech-gifts-for-her",
+            "Beauty tech"
+          ],
+          [
+            "dyson-vs-shark-hair-tools",
+            "Dyson vs Shark hair tools"
+          ],
+          [
+            "luxury-perfume-gifts-for-her",
+            "Luxury perfume"
+          ],
+          [
+            "perfume-gift-sets-for-women",
+            "Perfume gift sets"
+          ],
+          [
+            "self-care-gifts-for-women",
+            "Self-care"
+          ],
+          [
+            "spa-gifts-for-women",
+            "Spa gifts"
+          ],
+          [
+            "spa-gift-basket-for-women",
+            "Spa gift baskets"
+          ]
+        ]
+      },
+      {
+        "id": "style",
+        "short": "Jewelry & fashion",
+        "heading": "By interest: jewelry and fashion",
+        "links": [
+          [
+            "fine-jewelry-gifts-for-her",
+            "Fine jewelry"
+          ],
+          [
+            "pearl-jewelry-gifts-for-her",
+            "Pearl jewelry"
+          ],
+          [
+            "tennis-bracelet-gifts-for-her",
+            "Tennis bracelets"
+          ],
+          [
+            "designer-handbag-gifts-for-her",
+            "Designer handbags"
+          ],
+          [
+            "ugg-gifts-for-her",
+            "UGG"
+          ],
+          [
+            "cozy-gifts-for-her",
+            "Cozy gifts"
+          ]
+        ]
+      },
+      {
+        "id": "home",
+        "short": "Home & tech",
+        "heading": "By interest: home and tech",
+        "links": [
+          [
+            "christmas-candle-gift-sets",
+            "Christmas candle gift sets"
+          ],
+          [
+            "luxury-candle-gifts-for-her",
+            "Luxury candles"
+          ],
+          [
+            "tech-gifts-for-women",
+            "Tech gifts"
+          ]
+        ]
+      },
+      {
+        "id": "occasion",
+        "short": "By occasion",
+        "heading": "By occasion",
+        "links": [
+          [
+            "top-10-gifts-for-women-2026",
+            "Best gifts for women: start here"
+          ],
+          [
+            "last-minute-christmas-gifts-for-her",
+            "Last-minute Christmas gifts"
+          ],
+          [
+            "stocking-stuffers-for-women",
+            "Stocking stuffers for women"
+          ],
+          [
+            "white-elephant-gifts-for-women",
+            "White elephant swaps"
+          ],
+          [
+            "birthday-gifts-for-her",
+            "Birthday gifts for her"
+          ],
+          [
+            "birthday-gifts-for-wife",
+            "Birthday gifts for wife"
+          ],
+          [
+            "anniversary-gifts-for-wife",
+            "Anniversary gifts for wife"
+          ]
+        ]
+      }
+    ]
+  }
 }
