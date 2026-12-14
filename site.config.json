@@ -75,42 +75,16 @@
   ],
   "homeTitle": "Picks for Her: Best Gifts for Women, Wives & Girlfriends (2026)",
   "popular": [
-    {
-      "label": "Best gifts for women 2026",
-      "url": "/top-10-gifts-for-women-2026/"
-    },
-    {
-      "label": "Gifts for her 2026",
-      "url": "/gifts-for-her-2026/"
-    },
-    {
-      "label": "Christmas gifts for her",
-      "url": "/luxury-christmas-gifts-for-her/"
-    },
-    {
-      "label": "Cozy gifts for her",
-      "url": "/cozy-gifts-for-her/"
-    },
-    {
-      "label": "Christmas gifts for wife",
-      "url": "/christmas-gifts-for-wife/"
-    },
-    {
-      "label": "Christmas gifts for girlfriend",
-      "url": "/christmas-gifts-for-girlfriend/"
-    },
-    {
-      "label": "Christmas gifts for wife who has everything",
-      "url": "/christmas-gifts-for-wife-who-has-everything/"
-    },
-    {
-      "label": "Best gifts for women in their 20s",
-      "url": "/best-gifts-for-women-in-their-20s/"
-    },
-    {
-      "label": "Luxury gifts for mom",
-      "url": "/luxury-gifts-for-mom/"
-    }
+    {"label":"Best gifts for women","url":"/top-10-gifts-for-women-2026/"},
+    {"label":"Gifts for wife","url":"/gifts-for-wife/"},
+    {"label":"Dyson vs Shark hair tools","url":"/dyson-vs-shark-hair-tools/"},
+    {"label":"Beauty tech gifts","url":"/beauty-tech-gifts-for-her/"},
+    {"label":"Tech gifts for women","url":"/tech-gifts-for-women/"},
+    {"label":"Gifts for mom","url":"/christmas-gifts-for-mom/"},
+    {"label":"Gifts for wife who has everything","url":"/christmas-gifts-for-wife-who-has-everything/"},
+    {"label":"Gifts for book lovers","url":"/gifts-for-women-who-love-to-read/"},
+    {"label":"UGG gifts","url":"/ugg-gifts-for-her/"},
+    {"label":"Holiday gift checklist","url":"/holiday-gift-checklist/"}
   ],
   "noindexPillars": [
     "jewelry",
