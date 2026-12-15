@@ -1,7 +1,7 @@
 {
   "siteName": "Picks for Her",
   "siteKey": "her",
-  "tagline": "The best gifts for women, wives and girlfriends: Christmas, birthday and anniversary ideas she'll actually love",
+  "tagline": "Beauty tech, hair tools, skincare, home, travel and jewelry picks for women, organized by category, plus gift guides for every occasion",
   "siteUrl": "https://picksforher.com",
   "contactEmail": "",
   "amazonTag": "picksforher-20",
@@ -9,9 +9,9 @@
   "pinterestProfileUrl": "https://www.pinterest.com/saremdabiripicks/",
   "analyticsSnippet": "<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{\"token\": \"9a92e7af564b49948aca378aabfda7a6\"}'></script>",
   "headExtra": "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link href=\"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500&display=swap\" rel=\"stylesheet\">",
-  "homeEyebrow": "The Gift Edit for Her",
-  "homeH1": "Beautifully chosen. <em>Truly wanted.</em>",
-  "homeLedeTail": "Fine jewelry, coveted beauty tools, cashmere-soft comforts and fragrance: curated for taste, never clutter.",
+  "homeEyebrow": "Picks for women, by category",
+  "homeH1": "Things she'll reach for every day. <em>Gifts when you need them.</em>",
+  "homeLedeTail": "Browse by category below or jump to the gift guides. Picks are researched from specs and maker information, and we say so when a product has a known catch.",
   "sister": {
     "name": "Picks for Him",
     "url": "https://picksforhim.com"
@@ -73,18 +73,48 @@
       "blurb": "Curated edits for Christmas, birthdays, Valentine's Day and Mother's Day."
     }
   ],
-  "homeTitle": "Picks for Her: Best Gifts for Women, Wives & Girlfriends (2026)",
+  "homeTitle": "Picks for Her: Beauty Tech, Hair Tools, Skincare & Gift Guides",
   "popular": [
-    {"label":"Best gifts for women","url":"/top-10-gifts-for-women-2026/"},
-    {"label":"Gifts for wife","url":"/gifts-for-wife/"},
-    {"label":"Dyson vs Shark hair tools","url":"/dyson-vs-shark-hair-tools/"},
-    {"label":"Beauty tech gifts","url":"/beauty-tech-gifts-for-her/"},
-    {"label":"Tech gifts for women","url":"/tech-gifts-for-women/"},
-    {"label":"Gifts for mom","url":"/christmas-gifts-for-mom/"},
-    {"label":"Gifts for wife who has everything","url":"/christmas-gifts-for-wife-who-has-everything/"},
-    {"label":"Gifts for book lovers","url":"/gifts-for-women-who-love-to-read/"},
-    {"label":"UGG gifts","url":"/ugg-gifts-for-her/"},
-    {"label":"Holiday gift checklist","url":"/holiday-gift-checklist/"}
+    {
+      "label": "Best gifts for women",
+      "url": "/top-10-gifts-for-women-2026/"
+    },
+    {
+      "label": "Gifts for wife",
+      "url": "/gifts-for-wife/"
+    },
+    {
+      "label": "Dyson vs Shark hair tools",
+      "url": "/dyson-vs-shark-hair-tools/"
+    },
+    {
+      "label": "Beauty tech gifts",
+      "url": "/beauty-tech-gifts-for-her/"
+    },
+    {
+      "label": "Tech gifts for women",
+      "url": "/tech-gifts-for-women/"
+    },
+    {
+      "label": "Gifts for mom",
+      "url": "/christmas-gifts-for-mom/"
+    },
+    {
+      "label": "Gifts for wife who has everything",
+      "url": "/christmas-gifts-for-wife-who-has-everything/"
+    },
+    {
+      "label": "Gifts for book lovers",
+      "url": "/gifts-for-women-who-love-to-read/"
+    },
+    {
+      "label": "UGG gifts",
+      "url": "/ugg-gifts-for-her/"
+    },
+    {
+      "label": "Holiday gift checklist",
+      "url": "/holiday-gift-checklist/"
+    }
   ],
   "noindexPillars": [
     "jewelry",
@@ -206,34 +236,172 @@
   ],
   "navLinks": [
     {
-      "label": "Best Gifts for Women",
-      "url": "/top-10-gifts-for-women-2026/"
+      "label": "Beauty Tech",
+      "url": "/category/gift-guides/#beauty-tech"
     },
     {
-      "label": "Wife & Partner",
+      "label": "Hair Tools",
+      "url": "/category/gift-guides/#hair-tools"
+    },
+    {
+      "label": "Skincare",
+      "url": "/category/gift-guides/#skincare"
+    },
+    {
+      "label": "Home & Lifestyle",
+      "url": "/category/gift-guides/#home-lifestyle"
+    },
+    {
+      "label": "Travel",
+      "url": "/category/gift-guides/#travel"
+    },
+    {
+      "label": "Jewelry",
+      "url": "/category/gift-guides/#jewelry"
+    },
+    {
+      "label": "Gifts",
       "url": "/category/gift-guides/#partner"
-    },
-    {
-      "label": "Mom & Family",
-      "url": "/category/gift-guides/#family"
-    },
-    {
-      "label": "By Interest",
-      "url": "/category/gift-guides/#interest"
-    },
-    {
-      "label": "By Occasion",
-      "url": "/category/gift-guides/#occasion"
-    },
-    {
-      "label": "All Guides",
-      "url": "/category/gift-guides/"
     }
   ],
   "browse": {
     "pillar": "gift-guides",
-    "intro": "Start with the person, then what she's into. Each guide is written for one kind of reader, so pick the one closest to who you're shopping for. The line under each link says what that guide covers.",
+    "intro": "Shop by category first, or start with the person you're buying for. The line under each link says what that guide covers.",
     "groups": [
+      {
+        "id": "beauty-tech",
+        "short": "Beauty Tech",
+        "heading": "Beauty tech and gadgets",
+        "links": [
+          [
+            "beauty-tech-gifts-for-her",
+            "Beauty tech and devices"
+          ],
+          [
+            "tech-gifts-for-women",
+            "Tech gadgets for women"
+          ]
+        ]
+      },
+      {
+        "id": "hair-tools",
+        "short": "Hair Tools",
+        "heading": "Hair tools",
+        "links": [
+          [
+            "dyson-vs-shark-hair-tools",
+            "Dyson vs Shark hair tools compared"
+          ]
+        ]
+      },
+      {
+        "id": "skincare",
+        "short": "Skincare",
+        "heading": "Skincare, fragrance and self-care",
+        "links": [
+          [
+            "luxury-skincare-gifts-for-her",
+            "Skincare"
+          ],
+          [
+            "lip-gifts-for-her",
+            "Lip care"
+          ],
+          [
+            "luxury-perfume-gifts-for-her",
+            "Perfume"
+          ],
+          [
+            "perfume-gift-sets-for-women",
+            "Perfume gift sets"
+          ],
+          [
+            "self-care-gifts-for-women",
+            "Self-care"
+          ],
+          [
+            "spa-gifts-for-women",
+            "Spa at home"
+          ],
+          [
+            "spa-gift-basket-for-women",
+            "Spa gift baskets"
+          ]
+        ]
+      },
+      {
+        "id": "home-lifestyle",
+        "short": "Home & Lifestyle",
+        "heading": "Home and lifestyle",
+        "links": [
+          [
+            "cozy-gifts-for-her",
+            "Cozy home comforts"
+          ],
+          [
+            "luxury-candle-gifts-for-her",
+            "Candles"
+          ],
+          [
+            "christmas-candle-gift-sets",
+            "Candle gift sets"
+          ],
+          [
+            "gifts-for-women-who-love-to-cook",
+            "Cooking"
+          ],
+          [
+            "baking-gifts-for-women",
+            "Baking"
+          ],
+          [
+            "coffee-gifts-for-her",
+            "Coffee"
+          ],
+          [
+            "gifts-for-women-who-love-to-read",
+            "Reading"
+          ]
+        ]
+      },
+      {
+        "id": "travel",
+        "short": "Travel",
+        "heading": "Travel",
+        "links": [
+          [
+            "gifts-for-women-who-travel",
+            "Travel gear"
+          ]
+        ]
+      },
+      {
+        "id": "jewelry",
+        "short": "Jewelry",
+        "heading": "Jewelry and accessories",
+        "links": [
+          [
+            "fine-jewelry-gifts-for-her",
+            "Fine jewelry"
+          ],
+          [
+            "pearl-jewelry-gifts-for-her",
+            "Pearl jewelry"
+          ],
+          [
+            "tennis-bracelet-gifts-for-her",
+            "Tennis bracelets"
+          ],
+          [
+            "designer-handbag-gifts-for-her",
+            "Designer handbags"
+          ],
+          [
+            "ugg-gifts-for-her",
+            "UGG boots and slippers"
+          ]
+        ]
+      },
       {
         "id": "partner",
         "short": "Wife & partner",
@@ -389,29 +557,9 @@
       },
       {
         "id": "interest",
-        "short": "Food, books & travel",
-        "heading": "By interest: food, books, travel and pets",
+        "short": "Pet lovers",
+        "heading": "Gifts for pet lovers",
         "links": [
-          [
-            "gifts-for-women-who-love-to-cook",
-            "Cooking"
-          ],
-          [
-            "baking-gifts-for-women",
-            "Baking"
-          ],
-          [
-            "coffee-gifts-for-her",
-            "Coffee"
-          ],
-          [
-            "gifts-for-women-who-love-to-read",
-            "Reading"
-          ],
-          [
-            "gifts-for-women-who-travel",
-            "Travel"
-          ],
           [
             "christmas-gifts-for-dog-lovers",
             "Dog lovers"
@@ -419,99 +567,6 @@
           [
             "christmas-gifts-for-cat-lovers",
             "Cat lovers"
-          ]
-        ]
-      },
-      {
-        "id": "beauty",
-        "short": "Beauty & self-care",
-        "heading": "By interest: beauty, fragrance and self-care",
-        "links": [
-          [
-            "luxury-skincare-gifts-for-her",
-            "Luxury skincare"
-          ],
-          [
-            "lip-gifts-for-her",
-            "Lip care and color"
-          ],
-          [
-            "beauty-tech-gifts-for-her",
-            "Beauty tech"
-          ],
-          [
-            "dyson-vs-shark-hair-tools",
-            "Dyson vs Shark hair tools"
-          ],
-          [
-            "luxury-perfume-gifts-for-her",
-            "Luxury perfume"
-          ],
-          [
-            "perfume-gift-sets-for-women",
-            "Perfume gift sets"
-          ],
-          [
-            "self-care-gifts-for-women",
-            "Self-care"
-          ],
-          [
-            "spa-gifts-for-women",
-            "Spa gifts"
-          ],
-          [
-            "spa-gift-basket-for-women",
-            "Spa gift baskets"
-          ]
-        ]
-      },
-      {
-        "id": "style",
-        "short": "Jewelry & fashion",
-        "heading": "By interest: jewelry and fashion",
-        "links": [
-          [
-            "fine-jewelry-gifts-for-her",
-            "Fine jewelry"
-          ],
-          [
-            "pearl-jewelry-gifts-for-her",
-            "Pearl jewelry"
-          ],
-          [
-            "tennis-bracelet-gifts-for-her",
-            "Tennis bracelets"
-          ],
-          [
-            "designer-handbag-gifts-for-her",
-            "Designer handbags"
-          ],
-          [
-            "ugg-gifts-for-her",
-            "UGG"
-          ],
-          [
-            "cozy-gifts-for-her",
-            "Cozy gifts"
-          ]
-        ]
-      },
-      {
-        "id": "home",
-        "short": "Home & tech",
-        "heading": "By interest: home and tech",
-        "links": [
-          [
-            "christmas-candle-gift-sets",
-            "Christmas candle gift sets"
-          ],
-          [
-            "luxury-candle-gifts-for-her",
-            "Luxury candles"
-          ],
-          [
-            "tech-gifts-for-women",
-            "Tech gifts"
           ]
         ]
       },
@@ -551,5 +606,33 @@
         ]
       }
     ]
-  }
+  },
+  "shopTitle": "Shop by category",
+  "shopCategories": [
+    {
+      "label": "Beauty Tech",
+      "url": "/category/gift-guides/#beauty-tech"
+    },
+    {
+      "label": "Hair Tools",
+      "url": "/category/gift-guides/#hair-tools"
+    },
+    {
+      "label": "Skincare",
+      "url": "/category/gift-guides/#skincare"
+    },
+    {
+      "label": "Home & Lifestyle",
+      "url": "/category/gift-guides/#home-lifestyle"
+    },
+    {
+      "label": "Travel",
+      "url": "/category/gift-guides/#travel"
+    },
+    {
+      "label": "Jewelry",
+      "url": "/category/gift-guides/#jewelry"
+    }
+  ],
+  "popularTitle": "Popular guides"
 }
