@@ -1,9 +1,10 @@
 ---
 {
- "title": "Dyson vs Shark: The Luxury Hair Tools Worth Gifting",
+ "title": "Dyson vs Shark Hair Tools: Airwrap, Supersonic and FlexStyle Compared",
  "slug": "dyson-vs-shark-hair-tools",
  "pillar": "beauty",
  "date": "2026-10-17",
+ "updated": "2026-12-15",
  "description": "Dyson Supersonic Nural and Supersonic Travel vs the Shark FlexStyle air styler: how they differ, who each suits, and which one makes the better gift.",
  "heroAlt": "A sleek hair dryer and styling attachments on a marble vanity",
  "keyword": "dyson vs shark flexstyle",
@@ -62,6 +63,35 @@ A great hair tool is a daily luxury. She'll use it more than almost anything els
 Dyson and Shark lead this category, but they're built for slightly different routines. Here's how to choose.
 
 <!-- list -->
+
+## Dyson Airwrap vs Shark FlexStyle: the specs side by side
+
+People searching "Dyson vs Shark" usually mean the two air stylers: the Dyson Airwrap and the Shark FlexStyle. Here's how the current US models compare, using only what Dyson and Shark publish (checked December 15, 2026). Our picks above cover the FlexStyle and the Supersonic dryers; we don't currently link the Airwrap.
+
+| | Dyson Airwrap Co-anda2x | Shark FlexStyle (HD430) |
+|---|---|---|
+| What it is | Multi-styler and dryer with swap-on attachments | Dryer that twists into a styling wand |
+| Power | 1,700 W | 1,600 W |
+| Voltage | 120 V (US model) | 120 V (US model) |
+| Heat and airflow settings | 4 heat, 3 speed | 4 heat, 3 airflow, plus a cool shot |
+| Curling | Co-anda2x curling barrels (size and shape vary by edition) | Two 1.25 in auto-wrap curlers |
+| Smart features | Recognizes each attachment and applies preset heat and airflow; adjustable in the MyDyson app | Measures air temperature 1,000 times a second; no app |
+| Cord | 6.56 ft | 8 ft |
+| Weight | 0.9 lb (styler) | Shark lists 3.72 lb, which appears to be the whole kit; handle weight not published |
+| Hair-type editions | Straight+Wavy and Curly+Coily (with tension comb and diffuser) | Straight & Wavy and Curly & Coily (with diffuser) |
+| Warranty | See Dyson's warranty page for your model | 2 years (Shark product page) |
+
+### Which one fits her routine?
+
+- **She curls or waves most days:** both use airflow to wrap hair around the barrel. Dyson says the Co-anda2x has twice the air pressure of its previous generation, and its barrels come in more shapes.
+- **She mostly needs a fast dryer that can also style:** the FlexStyle's main body works as a full hair dryer once it's twisted straight; the Airwrap uses a Fast dryer attachment instead.
+- **She wants settings to take care of themselves:** the Airwrap's attachment recognition and app make it the more automatic of the two.
+- **She travels abroad:** both US models are 120 V. Dyson advises against using its styler with a voltage adapter, so neither is a travel tool for 220-240 V countries.
+- **Attachments:** Dyson says only Co-anda2x attachments fit the Co-anda2x, so older Airwrap attachments won't carry over.
+
+Prices change often, so compare current prices before you buy.
+
+Sources: [Dyson Airwrap Co-anda2x (US)](https://www.dyson.com/hair-care/hair-stylers/airwrap-co-anda2x/curly-coily-amber-silk), [Dyson Airwrap Co-anda2x 2025 edition (US)](https://www.dyson.com/hair-care/hair-stylers/airwrap-co-anda2x/2025-straight-wavy-ceramic-pink-rose-gold), [Shark FlexStyle HD430](https://www.sharkninja.com/shark-flexstyle-indigo-rush/HD433NV.html), [Shark FlexStyle with diffuser HD435](https://www.sharkninja.com/shark-flexstyle-air-styling-drying-system-with-diffuser/HD435.html).
 
 ## What to look for
 
