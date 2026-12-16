@@ -2910,5 +2910,35 @@
     "linkType": "program",
     "verified": true,
     "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "shark-cryoglow-fw312-amazon",
+    "name": "Shark CryoGlow LED face mask (FW312)",
+    "pillar": "beauty",
+    "merchant": "Amazon",
+    "description": "FDA 510(k) K242796: wrinkles and mild-to-moderate inflammatory acne; under-eye cooling",
+    "image": null,
+    "dateAdded": "2026-12-16",
+    "url": "https://www.amazon.com/dp/B0DYG4Q6PL",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-12-16",
+    "searchUrl": "https://www.amazon.com/s?k=shark+cryoglow+fw312",
+    "verifyNote": "ASIN already used site-wide for CryoGlow; model FW312PL per retailer listing mirrors; FW312 is the cleared model family (FW3XXXX)"
+  },
+  {
+    "id": "walkingpad-z1-amazon",
+    "name": "WalkingPad Z1 folding under-desk walking pad",
+    "pillar": "wellness",
+    "merchant": "Amazon",
+    "description": "1-4 mph, 242 lb limit, folds in half; no handrail",
+    "image": null,
+    "dateAdded": "2026-12-16",
+    "url": "https://www.amazon.com/dp/B0CRYCYZLL",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-12-16",
+    "searchUrl": "https://www.amazon.com/s?k=walkingpad+z1",
+    "verifyNote": "ASIN mapped to WALKINGPAD Z1 (part number WALKINGPAD Z1, 242 lb, 4 mph) per retailer listing mirrors; matches maker spec"
   }
 ]
