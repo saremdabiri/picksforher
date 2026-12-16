@@ -9,7 +9,7 @@
  "heroAlt": "A white LED face mask resting on a folded towel beside a skincare bottle",
  "keyword": "omnilux vs shark cryoglow",
  "quickPicks": [
-  "shark-cryoglow-fw312",
+  "shark-cryoglow-fw312-amazon",
   "omnilux-contour-face",
   "solawave-wrinkle-retreat-pro"
  ],
@@ -17,8 +17,8 @@
  "items": [
   {
    "title": "Shark CryoGlow (FW312): cleared for wrinkles and for mild-to-moderate acne",
-   "product": "shark-cryoglow-fw312",
-   "text": "Shark's 510(k) clearance (K242796, November 2024) lists the device as \"CryoGlow (FW3XXXX)\" and covers two uses: red and infrared light \"for the treatment of fine lines and wrinkles\" and red, blue and infrared light \"for the treatment of mild-to-moderate inflammatory acne.\" Sessions are short (6 minutes for the aging routine, 8 for acne), and there's a separate under-eye cooling mode.\n\n**Best for:** someone who wants one device for both fine lines and breakouts.\n\n**Not for:** anyone on photosensitizing medication such as isotretinoin or doxycycline, or with a pacemaker or other implant (both listed in Shark's manual).\n\n**Worth knowing:** a few Ulta reviewers have reported LEDs dimming or the unit stopping within months. These are individual reports, not a recall; the mask has a 2-year limited warranty. Shark's product page also showed a back-in-stock sign-up when we checked, so confirm availability."
+   "product": "shark-cryoglow-fw312-amazon",
+   "text": "Shark's 510(k) clearance (K242796, November 2024) lists the device as \"CryoGlow (FW3XXXX)\" and covers two uses: red and infrared light \"for the treatment of fine lines and wrinkles\" and red, blue and infrared light \"for the treatment of mild-to-moderate inflammatory acne.\" Sessions are short (6 minutes for the aging routine, 8 for acne), and there's a separate under-eye cooling mode.\n\n**Best for:** someone who wants one device for both fine lines and breakouts.\n\n**Not for:** anyone on photosensitizing medication such as isotretinoin or doxycycline, or with a pacemaker or other implant (both listed in Shark's manual).\n\n**Worth knowing:** a few Ulta reviewers have reported LEDs dimming or the unit stopping within months. These are individual reports, not a recall; the mask has a 2-year limited warranty."
   },
   {
    "title": "Omnilux Contour Face: flexible silicone, 10-minute sessions",
