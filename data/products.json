@@ -2921,8 +2921,9 @@
     "dateAdded": "2026-12-16",
     "url": "https://www.amazon.com/dp/B0DYG4Q6PL",
     "linkType": "product",
-    "verified": true,
-    "lastVerified": "2026-12-16",
+    "verified": false,
+    "lastVerified": null,
+    "verificationStatus": "AWAITING DIRECT AMAZON CHECK: ASIN identified indirectly on 2026-12-16 (not opened on amazon.com). Confirm product, model and variant at https://www.amazon.com/dp/<ASIN> (no tag) when Amazon is reachable; availability not verified.",
     "searchUrl": "https://www.amazon.com/s?k=shark+cryoglow+fw312",
     "verifyNote": "ASIN already used site-wide for CryoGlow; model FW312PL per retailer listing mirrors; FW312 is the cleared model family (FW3XXXX)"
   },
@@ -2936,8 +2937,9 @@
     "dateAdded": "2026-12-16",
     "url": "https://www.amazon.com/dp/B0CRYCYZLL",
     "linkType": "product",
-    "verified": true,
-    "lastVerified": "2026-12-16",
+    "verified": false,
+    "lastVerified": null,
+    "verificationStatus": "AWAITING DIRECT AMAZON CHECK: ASIN identified indirectly on 2026-12-16 (not opened on amazon.com). Confirm product, model and variant at https://www.amazon.com/dp/<ASIN> (no tag) when Amazon is reachable; availability not verified.",
     "searchUrl": "https://www.amazon.com/s?k=walkingpad+z1",
     "verifyNote": "ASIN mapped to WALKINGPAD Z1 (part number WALKINGPAD Z1, 242 lb, 4 mph) per retailer listing mirrors; matches maker spec"
   }
