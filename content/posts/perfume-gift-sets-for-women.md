@@ -17,12 +17,12 @@
   {
    "title": "Best floral: Viktor&Rolf Flowerbomb Eau de Parfum",
    "product": "viktor-rolf-flowerbomb",
-   "text": "Viktor&Rolf's warm floral in the faceted grenade bottle, one of the most-gifted designer perfumes. The Gucci Bloom boxed set is sold out on Amazon right now, so this is a full bottle that looks like a gift on its own.\n\n**Best for:** the woman who loves a rich, feminine floral. Rated 4.6 stars by 6,000+ buyers, sold by Viktor&Rolf."
+   "text": "Viktor&Rolf's warm floral in the faceted grenade bottle. It's a full bottle that looks like a gift on its own, no box set needed.\n\n**Best for:** the woman who loves a rich, feminine floral. Rated 4.6 stars by 6,000+ buyers, sold by Viktor&Rolf."
   },
   {
    "title": "The statement bottle: Carolina Herrera Good Girl Eau de Parfum",
    "product": "carolina-herrera-good-girl",
-   "text": "The famous stiletto-shaped bottle of Good Girl Eau de Parfum, a sultry jasmine, tonka and cocoa blend. The boxed set is sold out on Amazon right now, but the full bottle is just as gift-ready, and few perfume bottles look as good on a vanity.\n\n**Best for:** the glamorous wife or girlfriend. Rated 4.7 stars by 8,000+ buyers, sold by Carolina Herrera."
+   "text": "The famous stiletto-shaped bottle of Good Girl Eau de Parfum, a sultry jasmine, tonka and cocoa blend. The full bottle is just as gift-ready as a boxed set, and few perfume bottles look as good on a vanity.\n\n**Best for:** the glamorous wife or girlfriend. Rated 4.7 stars by 8,000+ buyers, sold by Carolina Herrera."
   },
   {
    "title": "Most cozy: Maison Margiela Replica By the Fireplace",
@@ -58,7 +58,7 @@
  "faq": [
   {
    "q": "What are the best perfume gift sets for women in 2026?",
-   "a": "The best perfume gift sets for women in 2026 are the Versace Bright Crystal 4-piece set (shipped and sold by Amazon.com) and the Maison Margiela Replica discovery set. Many other boxed sets are sold out or only offered by third-party resellers on Amazon right now, so a brand-sold full bottle of Carolina Herrera Good Girl, Viktor&Rolf Flowerbomb, Armani My Way or Replica By the Fireplace is the next-best gift-ready pick."
+   "a": "The best perfume gift sets for women in 2026 are the Versace Bright Crystal 4-piece set (shipped and sold by Amazon.com) and the Maison Margiela Replica discovery set. Boxed sets come and go, and some are sold only by third-party resellers, so a brand-sold full bottle of Carolina Herrera Good Girl, Viktor&Rolf Flowerbomb, Armani My Way or Replica By the Fireplace is the next-best gift-ready pick."
   },
   {
    "q": "Is a perfume gift set better than a bottle?",
