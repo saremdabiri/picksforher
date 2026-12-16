@@ -1,10 +1,10 @@
 ---
 {
- "title": "Last Minute Christmas Gifts for Her 2026: Don't Let Her Know You Shopped Late. 8 Gifts That Look Planned",
+ "title": "Last Minute Christmas Gifts for Her 2026: 10 Gifts That Look Planned, Including Digital Gifts",
  "slug": "last-minute-christmas-gifts-for-her",
  "pillar": "gift-guides",
  "date": "2026-11-27",
- "description": "Last minute Christmas gifts for her in 2026: 8 popular, in-stock Amazon picks that look planned, from a Barefoot Dreams throw and UGG Tasman slippers to a Kindle Paperwhite and a NEST holiday candle, plus 2026 shipping cutoffs, a comparison table and FAQ.",
+ "description": "Last minute Christmas gifts for her in 2026: 10 picks that look planned, from a Barefoot Dreams throw and UGG Tasman slippers to a Kindle Paperwhite and a NEST holiday candle, plus two gift memberships Amazon delivers digitally, a comparison table and FAQ.",
  "heroAlt": "A Christmas gift with a gold ribbon next to a cozy knit throw, a holiday candle and suede slippers on a bed",
  "keyword": "last minute christmas gifts for her",
  "quickPicks": [
@@ -12,7 +12,7 @@
   "ugg-tasman",
   "kindle-paperwhite-signature"
  ],
- "listHeading": "8 last minute Christmas gifts for her",
+ "listHeading": "10 last minute Christmas gifts for her",
  "pinTag": "Last Minute Christmas Gifts for Her",
  "pinHeadlines": [
   "Last Minute Christmas Gifts for Her",
@@ -60,6 +60,16 @@
    "title": "Best flowers that last: LEGO Botanicals Pretty Pink Flower Bouquet",
    "product": "lego-botanicals-pink-bouquet",
    "text": "A buildable bouquet that never wilts. Building it is a relaxing evening activity, and it stays on display for years.\n\n**Best for:** women who love flowers, crafts or a quiet project. Rated 4.3 stars or higher when checked on November 25, 2026.\n\n**Skip it if:** she doesn't enjoy building things."
+  },
+  {
+   "title": "Too late to ship? An Audible gift membership",
+   "product": "audible-gift-membership",
+   "text": "Amazon sells Audible memberships as gifts in 1-, 3-, 6- and 12-month plans and delivers them digitally, so this works even after shipping cutoffs pass.\n\n**Best for:** commuters, runners and anyone who listens more than they read.\n\n**Skip it if:** they already pay for Audible."
+  },
+  {
+   "title": "Too late to ship? A Kindle Unlimited gift membership",
+   "product": "kindle-unlimited-gift",
+   "text": "Amazon's ebook subscription, given as a 6-, 12- or 24-month gift and delivered digitally. It covers a large catalog of ebooks, read on a Kindle or in the free Kindle app on a phone or tablet.\n\n**Best for:** readers who go through several books a month.\n\n**Skip it if:** they mostly want new releases from big publishers, which often aren't included."
   }
  ],
  "faq": [
@@ -78,8 +88,13 @@
   {
    "q": "What can I get my girlfriend last minute that still feels thoughtful?",
    "a": "Choose something tied to what she loves. A Kindle Paperwhite for a reader, the LEGO Botanicals bouquet for a flower lover, or Sol de Janeiro cream for a beauty fan all feel personal. A short card about why you picked it matters more than the price."
+  },
+  {
+   "q": "What can I give if it's too late to ship?",
+   "a": "A gift membership that Amazon delivers digitally, such as Audible (1 to 12 months) or Kindle Unlimited (6 to 24 months). Both are on this list. For anything physical, check the delivery date at checkout before you order."
   }
- ]
+ ],
+ "updated": "2026-12-16"
 }
 ---
 
