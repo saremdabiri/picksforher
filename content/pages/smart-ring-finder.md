@@ -1,14 +1,18 @@
 ---
-{"title": "Smart Ring Finder: Oura vs RingConn vs Ultrahuman vs Galaxy Ring", "description": "Answer three questions (phone, subscription, what matters most) and get a smart ring matched from maker specs: Oura Ring 5, RingConn Gen 3, Ultrahuman Ring PRO, Circular Ring 2 or Samsung Galaxy Ring.", "slug": "smart-ring-finder", "tool": "smart-ring-finder"}
+{"title": "Smart Ring Finder for Women: Cycle Tracking, Sleep and No-Subscription Picks", "description": "Answer three questions and get a smart ring matched from maker specs, with cycle and pregnancy features, sleep insights, sizing and subscription costs compared: Oura Ring 5, RingConn Gen 3, Ultrahuman Ring PRO, Circular Ring 2, Galaxy Ring.", "slug": "smart-ring-finder", "tool": "smart-ring-finder"}
 ---
-Smart rings look alike, but they differ in three ways that decide whether you'll keep wearing one: which phones they work with, whether you pay a membership, and how long they last between charges. This finder matches your answers to what each maker publishes and suggests a best match and one alternative.
+A smart ring is a discreet way to track sleep and cycles: no screen, no strap, and nothing to take off at night. The catch is that rings differ in three ways that decide whether you'll keep wearing one: which phones they work with, whether you pay a membership, and which health features are included or sold as extras. This finder matches your answers to what each maker publishes.
 
 <!-- tool -->
 
-## How the finder decides
+## Cycle and pregnancy features, ring by ring
 
-- **Phone first.** Samsung's Galaxy Ring works only with Android, and some of its features need a Galaxy phone. Oura, RingConn, Ultrahuman and Circular work with iPhone and Android.
-- **Membership second.** Oura needs a paid membership for full features. RingConn, Ultrahuman (core features), Circular and Samsung don't charge a monthly fee.
-- **Then your priority.** Ultrahuman lists the longest battery (up to 15 days for Ring PRO), RingConn Gen 3 and Oura Ring 5 are the slimmest here at about 2.3 mm thick, and Circular Ring 2 is the one here with a single-lead ECG sensor.
+- **Oura Ring 5:** Oura lists cycle and pregnancy features. Full features need Oura's paid membership.
+- **Ultrahuman Ring PRO:** core tracking has no subscription; Ultrahuman sells Cycle & Ovulation Pro as an optional paid add-on.
+- **RingConn, Circular and Samsung:** no monthly fee; check each maker's page for the women's-health features it lists today.
 
-Every spec comes from the maker's own website, checked December 16, 2026. We haven't tested these rings, and makers update specs and features, so confirm on the product page before you buy. These are wellness devices, not medical devices.
+## Sizing and fit
+
+Every maker uses its own sizes, so order the free sizing kit first (Circular charges a small fee for its kit). Wear the sizer for a full day: fingers swell in the evening and after exercise.
+
+Every spec comes from the maker's own website, checked December 16, 2026. We haven't tested these rings, and makers update features, so confirm on the product page before you buy. These are wellness devices, not medical devices, and none is a substitute for medical advice about cycles or pregnancy.
