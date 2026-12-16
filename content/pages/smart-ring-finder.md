@@ -7,7 +7,7 @@ A smart ring is a discreet way to track sleep and cycles: no screen, no strap, a
 
 ## Cycle and pregnancy features, ring by ring
 
-- **Oura Ring 5:** Oura lists cycle and pregnancy features. Full features need Oura's paid membership.
+- **Oura Ring 5:** Oura lists cycle and pregnancy insights among its features. Full features need Oura's paid membership. These are wellness insights, not a contraceptive, fertility treatment or pregnancy test.
 - **Ultrahuman Ring PRO:** core tracking has no subscription; Ultrahuman sells Cycle & Ovulation Pro as an optional paid add-on.
 - **RingConn, Circular and Samsung:** no monthly fee; check each maker's page for the women's-health features it lists today.
 
@@ -15,4 +15,4 @@ A smart ring is a discreet way to track sleep and cycles: no screen, no strap, a
 
 Every maker uses its own sizes, so order the free sizing kit first (Circular charges a small fee for its kit). Wear the sizer for a full day: fingers swell in the evening and after exercise.
 
-Every spec comes from the maker's own website, checked December 16, 2026. We haven't tested these rings, and makers update features, so confirm on the product page before you buy. These are wellness devices, not medical devices, and none is a substitute for medical advice about cycles or pregnancy.
+Every spec comes from the maker's own website, checked December 16, 2026. We haven't tested these rings, and makers update features, so confirm on the product page before you buy. Treat these rings as wellness devices: RingConn and Ultrahuman say their rings are not medical devices, and none of these makers' product pages claims an FDA clearance for the ring itself. None is a substitute for medical advice about cycles, pregnancy or heart rhythm.
