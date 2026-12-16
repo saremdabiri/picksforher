@@ -564,7 +564,7 @@ for (const post of posts) {
 
 // Home
 {
-  const pillarsHtml = config.pillars.map((p) => {
+  const pillarsHtml = config.pillars.filter((p) => posts.some((x) => x.pillar === p.slug)).map((p) => {
     const n = posts.filter((x) => x.pillar === p.slug).length;
     return `<a class="pillar pillar-${p.slug}" href="/category/${p.slug}/"><strong>${esc(p.name)}</strong><span>${esc(p.blurb)}</span><em>${n ? n + (n === 1 ? ' guide' : ' guides') : 'New edit coming soon'}</em></a>`;
   }).join('');
