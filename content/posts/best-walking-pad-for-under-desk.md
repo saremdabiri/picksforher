@@ -62,7 +62,7 @@
 ---
 A walking pad lets you add steps while you answer email, but the right one depends on three numbers: your weight, your floor space and how fast you actually walk while typing. Here's how the three current WalkingPad models compare, using only what the maker publishes (checked December 16, 2026).
 
-**About the links on this page:** the buttons go to each maker's own website. They are **unpaid links**: we earn nothing if you buy through them today. If a brand later approves us for its affiliate program, we'll switch to a paid link and say so, as we do for all affiliate links.
+**About the links on this page:** the WalkingPad Z1 button goes to Amazon, where we earn a commission as an Amazon Associate if you buy. The other buttons go to each maker's own website and are **unpaid links**: we earn nothing if you buy through them today. If a brand later approves us for its affiliate program, we'll switch to a paid link and say so, as we do for all affiliate links.
 
 <!-- list -->
 
