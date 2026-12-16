@@ -9,7 +9,7 @@
  "heroAlt": "A slim folding walking pad under a standing desk in a bright home office",
  "keyword": "best walking pad for under desk",
  "quickPicks": [
-  "walkingpad-z1",
+  "walkingpad-z1-amazon",
   "walkingpad-c2",
   "walkingpad-a1-pro"
  ],
@@ -17,7 +17,7 @@
  "items": [
   {
    "title": "WalkingPad Z1: the simplest fit for light daily walking",
-   "product": "walkingpad-z1",
+   "product": "walkingpad-z1-amazon",
    "text": "The Z1 is KingSmith's entry walking pad: 1 to 4 mph, a 242 lb user limit, a 47.6 x 15.7 in walking area and a deck that folds in half to 31.8 x 22 in for storage. It arrives assembled and is controlled by remote or the KS Fit app.\n\n**Best for:** walking while you work, in a home where it has to slide under a bed or sofa afterward.\n\n**Not for:** anyone over 242 lb, or anyone who wants a handrail (WalkingPad sells a separate Z1R with one)."
   },
   {
