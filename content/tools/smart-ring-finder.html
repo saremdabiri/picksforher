@@ -56,7 +56,7 @@
     var first, second, notes = [];
     if (pri === 'ecg') { first = 'circ'; second = phone === 'galaxy' ? 'gal' : 'rc3'; notes.push('Smart rings are wellness devices; for a heart-rhythm concern, talk to a doctor.'); }
     else if (pri === 'battery') { first = 'uhp'; second = 'rc3'; }
-    else if (pri === 'cycle') { first = nosub ? 'uhp' : 'oura'; second = nosub ? 'rc3' : 'uhp'; notes.push(nosub ? 'Ultrahuman sells its Cycle & Ovulation Pro feature as an optional paid add-on; Oura includes cycle and pregnancy features with its membership.' : 'Oura lists cycle and pregnancy features with its membership; Ultrahuman sells Cycle & Ovulation Pro as a paid add-on.'); }
+    else if (pri === 'cycle') { first = nosub ? 'uhp' : 'oura'; second = nosub ? 'rc3' : 'uhp'; notes.push(nosub ? 'Ultrahuman sells its Cycle & Ovulation Pro feature as an optional paid add-on; Oura lists cycle and pregnancy insights, with full features behind its membership.' : 'Oura lists cycle and pregnancy insights, with full features behind its membership; Ultrahuman sells Cycle & Ovulation Pro as a paid add-on. These are wellness insights, not contraception or a pregnancy test.'); }
     else if (pri === 'thin') { first = 'rc3'; second = nosub ? 'uhp' : 'oura'; }
     else { first = nosub ? 'rc3' : 'oura'; second = nosub ? 'uhp' : 'rc3'; }
     if (phone === 'galaxy' && pri !== 'ecg') { second = first; first = 'gal'; if (second === 'gal') second = 'rc3'; }
