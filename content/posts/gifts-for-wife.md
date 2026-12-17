@@ -17,7 +17,7 @@
   {
    "title": "The sparkle she'll wear every day: Swarovski Una Angelic necklace",
    "product": "swarovski-una-angelic",
-   "text": "A full circle of brilliant Swarovski crystal that dresses up anything from jeans to a black dress. Rated 4.8 stars and sold by Amazon.com. More in our [fine jewelry guide](/fine-jewelry-gifts-for-her/). Prefer silver? The silver-tone version is the first of our Quick picks above."
+   "text": "A full circle of brilliant Swarovski crystal that dresses up anything from jeans to a black dress. More in our [fine jewelry guide](/fine-jewelry-gifts-for-her/). Prefer silver? The silver-tone version is the first of our Quick picks above."
   },
   {
    "title": "For her everyday routine: Oura Ring 5",
@@ -27,7 +27,7 @@
   {
    "title": "For her everyday: Apple Watch Series 12",
    "product": "apple-watch-series-12",
-   "text": "Apple's newest watch, and one of the most-bought gifts on Amazon right now (10K+ in the past month). Workouts, sleep tracking, calls and Apple Pay from her wrist."
+   "text": "Workouts, sleep tracking, calls and Apple Pay from her wrist."
   },
   {
    "title": "The signature scent: Lancôme La Vie Est Belle",
@@ -37,7 +37,7 @@
   {
    "title": "The trending one: LEGO Botanicals Mini Orchid",
    "product": "lego-botanicals-mini-orchid",
-   "text": "A relaxing build for adults that turns into an elegant orchid that never needs watering. One of Amazon's most-bought gifts right now (10K+ in the past month), rated 4.9 stars and sold by Amazon.com."
+   "text": "A relaxing build for adults that turns into an elegant orchid that never needs watering."
   },
   {
    "title": "The cozy one: Barefoot Dreams CozyChic throw",
@@ -47,12 +47,12 @@
   {
    "title": "For the reader: Kindle Scribe Colorsoft",
    "product": "kindle-scribe-colorsoft",
-   "text": "An 11-inch color e-reader she can also write and sketch on, pen included. One of Amazon's most-bought gifts right now (3K+ in the past month)."
+   "text": "An 11-inch color e-reader she can also write and sketch on, pen included."
   },
   {
    "title": "For everyday luxury: Michael Kors Voyager tote",
    "product": "michael-kors-voyager-tote",
-   "text": "A structured tote that goes from work to dinner. One of the most-bought designer bags on Amazon right now."
+   "text": "A structured tote that goes from work to dinner."
   },
   {
    "title": "For the skincare lover: Estée Lauder Advanced Night Repair",
@@ -62,22 +62,22 @@
   {
    "title": "The scent she'll wear every day: Maison Margiela Replica Bubble Bath",
    "product": "maison-margiela-replica-lazy-sunday-morning",
-   "text": "A clean, soft soap-bubble scent of coconut milk, rose and white musk from Maison Margiela's Replica line, the fragrance version of a hot foaming bath. Rated 4.4 stars by more than 300 buyers and sold by Maison Margiela on Amazon. Find more in our [perfume guide](/luxury-perfume-gifts-for-her/)."
+   "text": "A clean, soft soap-bubble scent of coconut milk, rose and white musk from Maison Margiela's Replica line, the fragrance version of a hot foaming bath. Find more in our [perfume guide](/luxury-perfume-gifts-for-her/)."
   },
   {
    "title": "For the woman with a skincare routine: ELEMIS Pro-Collagen Marine Cream SPF 30",
    "product": "elemis-pro-collagen-cream",
-   "text": "A cult-favorite day cream with built-in sun protection, rated 4.6 stars by more than two thousand buyers. Marked down right now. More ideas in our [skincare gift guide](/luxury-skincare-gifts-for-her/)."
+   "text": "A day cream with built-in sun protection, so it fits into a morning routine in one step. More ideas in our [skincare gift guide](/luxury-skincare-gifts-for-her/)."
   },
   {
    "title": "For the wife who loves to cook: Le Creuset Round Dutch Oven",
    "product": "le-creuset-dutch-oven",
-   "text": "The enameled cast-iron pot she'll use for decades and pass down. This 6.5 qt Signature deep round oven needs no seasoning and is rated 4.7 stars. Shipped and sold by Amazon; check today's price before you buy."
+   "text": "The enameled cast-iron pot she'll use for decades and pass down. This 6.5 qt Signature deep round oven needs no seasoning. Shipped and sold by Amazon; check today's price before you buy."
   },
   {
    "title": "The statement perfume: Carolina Herrera Good Girl",
    "product": "carolina-herrera-good-girl",
-   "text": "The stiletto-bottle Good Girl Eau de Parfum, a sultry jasmine, tonka and cocoa blend that looks like a gift before it's wrapped. Rated 4.7 stars by 8,000+ buyers, 1,000+ bought last month, sold by Carolina Herrera. Check today's price before you buy. More ideas in our [perfume gift sets guide](/perfume-gift-sets-for-women/)."
+   "text": "The stiletto-bottle Good Girl Eau de Parfum, a sultry jasmine, tonka and cocoa blend that looks like a gift before it's wrapped. Check today's price before you buy. More ideas in our [perfume gift sets guide](/perfume-gift-sets-for-women/)."
   }
  ],
  "faq": [
@@ -110,8 +110,6 @@
 The best gift for your wife is one that shows you've been paying attention: the thing she keeps looking at but won't buy for herself.
 
 These are the gifts wives love, for Christmas, her birthday and your anniversary.
-
-**Shopping Black Friday?** Several of her favorites are already marked down. See our [Black Friday gifts for her 2026](/black-friday-gifts-for-her-2026/): the luxury picks that are on sale now.
 
 <!-- list -->
 
