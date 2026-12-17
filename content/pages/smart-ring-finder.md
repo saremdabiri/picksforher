@@ -13,6 +13,6 @@ A smart ring is a discreet way to track sleep and cycles: no screen, no strap, a
 
 ## Sizing and fit
 
-Every maker uses its own sizes, so order the free sizing kit first (Circular charges a small fee for its kit). Wear the sizer for a full day: fingers swell in the evening and after exercise.
+Every maker uses its own sizes, so use the maker's sizing kit first. Oura, RingConn, Samsung and Ultrahuman send it free when you order the ring from their own store, and the ring ships after you confirm your size. Circular charges 5 USD for its kit, and RingConn adds a 10 USD non-refundable shipping fee if you buy a kit on its own (checked on the makers' sites December 17, 2026). Wear the sizer for a full day: fingers swell in the evening and after exercise.
 
 Every spec comes from the maker's own website, checked December 16, 2026. We haven't tested these rings, and makers update features, so confirm on the product page before you buy. Treat these rings as wellness devices: RingConn and Ultrahuman say their rings are not medical devices, and none of these makers' product pages claims an FDA clearance for the ring itself. None is a substitute for medical advice about cycles, pregnancy or heart rhythm.
