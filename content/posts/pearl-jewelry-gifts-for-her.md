@@ -24,42 +24,42 @@
   {
    "title": "The classic: The Pearl Source freshwater pearl necklace",
    "product": "pearl-source-freshwater-pearl-necklace",
-   "text": "A strand of white freshwater cultured pearls, the timeless gift that goes with a little black dress, a sweater or a wedding outfit. It comes in a gift box, ready to wrap.\n\n**Best for:** a first real pearl necklace. Over 100 bought in the past month. Sold by The Pearl Source. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** she prefers delicate, minimal jewelry; see the pendant below."
+   "text": "A strand of white freshwater cultured pearls, the timeless gift that goes with a little black dress, a sweater or a wedding outfit. It comes in a gift box, ready to wrap.\n\n**Best for:** a first real pearl necklace. Sold by The Pearl Source.\n\n**Skip it if:** she prefers delicate, minimal jewelry; see the pendant below."
   },
   {
    "title": "The upgrade: The Pearl Source AAAA strand",
    "product": "pearl-source-aaaa-freshwater-pearl-necklace",
-   "text": "The same classic strand in a higher AAAA grade, chosen for rounder shape and stronger luster. This is the one for a milestone: an anniversary, a big birthday or a first Christmas married.\n\n**Best for:** a milestone gift that feels heirloom-worthy. Sold by The Pearl Source. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** she already owns a strand; earrings or a bracelet will match it."
+   "text": "The same classic strand in a higher AAAA grade, chosen for rounder shape and stronger luster. This is the one for a milestone: an anniversary, a big birthday or a first Christmas married.\n\n**Best for:** a milestone gift that feels heirloom-worthy. Sold by The Pearl Source.\n\n**Skip it if:** she already owns a strand; earrings or a bracelet will match it."
   },
   {
    "title": "Delicate everyday pearl: The Pearl Source infinity pendant",
    "product": "pearl-source-freshwater-pearl-infinity-pendant",
-   "text": "A single freshwater pearl hanging from a small infinity design on a fine chain. It's subtle enough to wear every day and carries a quiet meaning.\n\n**Best for:** wives and girlfriends who wear dainty jewelry daily. Sold by The Pearl Source. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** she wants a statement piece."
+   "text": "A single freshwater pearl hanging from a small infinity design on a fine chain. It's subtle enough to wear every day and carries a quiet meaning.\n\n**Best for:** wives and girlfriends who wear dainty jewelry daily. Sold by The Pearl Source.\n\n**Skip it if:** she wants a statement piece."
   },
   {
    "title": "The bestselling studs: PAVOI pearl stud earrings",
    "product": "pavoi-pearl-stud-earrings",
-   "text": "Round freshwater cultured pearl studs on 14K gold plated posts. With thousands of reviews, they're one of the most popular pearl gifts on Amazon and come in several sizes.\n\n**Best for:** an easy gift she'll wear with everything. Over 1,000 bought in the past month. Sold by PAVOI Jewelry. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** she only wears solid gold; the Pearl Source studs are the step up."
+   "text": "Round freshwater cultured pearl studs on 14K gold plated posts. With thousands of reviews, they're one of the most popular pearl gifts on Amazon and come in several sizes.\n\n**Best for:** an easy gift she'll wear with everything. Sold by PAVOI Jewelry.\n\n**Skip it if:** she only wears solid gold; the Pearl Source studs are the step up."
   },
   {
    "title": "Gift-boxed studs: The Pearl Source AAAA stud earrings",
    "product": "pearl-source-pearl-stud-earrings",
-   "text": "AAAA grade white freshwater pearl studs that match the necklaces above, in a gift box. Pearl studs are the piece most women reach for first.\n\n**Best for:** pairing with the pearl necklace as a set. Sold by The Pearl Source. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** her ears are sensitive to anything but a metal she already wears; check the post material on the listing."
+   "text": "AAAA grade white freshwater pearl studs that match the necklaces above, in a gift box. Pearl studs are the piece most women reach for first.\n\n**Best for:** pairing with the pearl necklace as a set. Sold by The Pearl Source.\n\n**Skip it if:** her ears are sensitive to anything but a metal she already wears; check the post material on the listing."
   },
   {
    "title": "A little movement: The Pearl Source pearl dangle earrings",
    "product": "pearl-source-pearl-dangle-earrings",
-   "text": "Freshwater pearl drops that hang just below the lobe. They feel dressier than studs for holiday parties and weddings, and they're highly rated.\n\n**Best for:** the woman who loves going out and dressing up. Sold by The Pearl Source. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** she only wears studs."
+   "text": "Freshwater pearl drops that hang just below the lobe. They feel dressier than studs for holiday parties and weddings, and they're highly rated.\n\n**Best for:** the woman who loves going out and dressing up. Sold by The Pearl Source.\n\n**Skip it if:** she only wears studs."
   },
   {
    "title": "For her wrist: The Pearl Source pearl bracelet",
    "product": "pearl-source-pearl-bracelet",
-   "text": "A single strand of white freshwater pearls as a bracelet. It layers with a watch or a tennis bracelet and completes a set with the necklace.\n\n**Best for:** completing a pearl set. Sold by The Pearl Source. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** she never wears bracelets."
+   "text": "A single strand of white freshwater pearls as a bracelet. It layers with a watch or a tennis bracelet and completes a set with the necklace.\n\n**Best for:** completing a pearl set. Sold by The Pearl Source.\n\n**Skip it if:** she never wears bracelets."
   },
   {
    "title": "The modern pearl: Kendra Scott Ashton pendant",
    "product": "kendra-scott-ashton-pearl-pendant",
-   "text": "Kendra Scott's take on the pearl pendant, a small white pearl on a delicate chain in the brand's signature style. A good pick for younger women who love Kendra Scott.\n\n**Best for:** daughters, girlfriends and Kendra Scott fans. Over 200 bought in the past month. Sold by KENDRA SCOTT Authorized. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** she wants classic strand pearls."
+   "text": "Kendra Scott's take on the pearl pendant, a small white pearl on a delicate chain in the brand's signature style. A good pick for younger women who love Kendra Scott.\n\n**Best for:** daughters, girlfriends and Kendra Scott fans. Sold by KENDRA SCOTT Authorized.\n\n**Skip it if:** she wants classic strand pearls."
   }
  ],
  "faq": [
@@ -84,7 +84,7 @@
 ---
 Shopping for **pearl jewelry gifts for her**? Pearls are the rare gift that feels classic at every age: a first strand for a girlfriend, studs she'll wear every day, or an heirloom-grade necklace for a wife or mom. This list keeps it simple and classy.
 
-Every product here was checked on Amazon on November 28, 2026: in stock with Add to Cart, rated 4.3 stars or higher, and sold by the brand (The Pearl Source, PAVOI or Kendra Scott). Prices change often before Christmas and over Cyber Monday, so check the current price on Amazon. We haven't handled every piece here.
+Every product here was checked on Amazon on November 28, 2026 to be sold by the brand (The Pearl Source, PAVOI or Kendra Scott). Prices change often, so check the current price on Amazon. We haven't handled every piece here.
 
 <!-- list -->
 
