@@ -28,7 +28,7 @@
   {
    "title": "Solawave Wrinkle Retreat Pro: 3-minute sessions, goggles included",
    "product": "solawave-wrinkle-retreat-pro",
-   "text": "Solawave's mask uses four wavelengths (605, 630, 660 and 830 nm) across 320 LEDs in 3-minute sessions, 3 to 5 times a week. Its 510(k) clearance (K252983) is for \"treating full-face wrinkles\" only, not acne.\n\n**Best for:** short routines.\n\n**Not for:** anyone under 18, pregnant or breastfeeding, or with a history of light-triggered seizures or epilepsy. Protective goggles come in the box, and Solawave's help center says to use the mask with the protective eyewear installed."
+   "text": "Solawave's mask uses four wavelengths (605, 630, 660 and 830 nm) across 320 LEDs in 3-minute sessions, 3 to 5 times a week. Its 510(k) clearance (K252983, December 2025) is held by the manufacturer, Shenzhen Goodwind Technology, for the Wrinkle Retreat Pro Light Therapy Face Mask (model PH-m03), and is for \"treating full-face wrinkles\" only, not acne.\n\n**Best for:** short routines.\n\n**Not for:** anyone under 18, pregnant or breastfeeding, or with a history of light-triggered seizures or epilepsy. Protective goggles come in the box, and Solawave's help center says to use the mask with the protective eyewear installed."
   }
  ],
  "faq": [
