@@ -34,7 +34,7 @@
  "faq": [
   {
    "q": "What's the difference between FDA cleared and FDA approved?",
-   "a": "These masks reach the market through 510(k) clearance: the FDA found each one substantially equivalent to an existing device for a stated use. None of them is \"FDA approved\", and \"FDA registered\" or \"listed\" is not a clearance. Clearance also doesn't mean a device works better than another one."
+   "a": "LED masks like these reach the market through 510(k) clearance: for a cleared model, the FDA found it substantially equivalent to a device already on the market for a stated use. That is not FDA approval, which is a separate, stricter review. None of these masks is \"FDA approved\", and \"FDA registered\" or \"listed\" is not a clearance. Clearance also doesn't mean a device works better than another one."
   },
   {
    "q": "How do I check whether a mask is really FDA cleared?",
@@ -62,7 +62,7 @@
 ---
 "FDA-cleared" is on almost every LED mask box, but a clearance states exactly what a device is cleared to treat, and it isn't the same for every mask. It also isn't a ranking: clearance doesn't mean one mask works better than another or that results are guaranteed. We looked up each mask in the FDA's 510(k) records and the makers' manuals (checked December 16, 2026).
 
-**About the links on this page:** the buttons go to each maker's own website. They are **unpaid links**: we earn nothing if you buy through them today. If a brand later approves us for its affiliate program, we'll switch to a paid link and say so, as we do for all affiliate links.
+**About the links on this page:** the Shark button goes to Amazon and is an **affiliate link**: as an Amazon Associate we may earn a commission if you buy through it, at no extra cost to you. The Omnilux and Solawave buttons go to each maker's own website and are **unpaid links**: we earn nothing if you buy through them today. If a brand later approves us for its affiliate program, we'll switch to a paid link and say so. No brand paid to be included.
 
 <!-- list -->
 
