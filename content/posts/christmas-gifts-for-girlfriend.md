@@ -130,3 +130,5 @@ More ideas: [gifts for girlfriend](/gifts-for-girlfriend/) (any occasion), [luxu
 
 
 Running out of time? See [last minute Christmas gifts for her](/last-minute-christmas-gifts-for-her/), with 2026 shipping cutoffs.
+
+**Related:** newly married? See [Christmas gifts for your wife in your first year of marriage](/christmas-gifts-for-wife-first-year-married/).
