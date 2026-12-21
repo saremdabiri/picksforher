@@ -81,3 +81,5 @@ We focused on listings sold directly by the brand or by Amazon, so you're giving
 - **Make it a ritual.** Pair skincare with a cozy throw or candle for a night in.
 
 See our [Christmas gift edit for her](/luxury-christmas-gifts-for-her/) and [fragrance gift guide](/luxury-perfume-gifts-for-her/) for more.
+
+**Related guides:** for smaller beauty gifts, see [lip gifts for her](/lip-gifts-for-her/); for a full pampering present, see [spa gifts for women](/spa-gifts-for-women/) and our [spa gift basket guide](/spa-gift-basket-for-women/).
