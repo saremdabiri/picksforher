@@ -70,3 +70,5 @@ This edit focuses on four gifts that feel special, last beautifully and go with 
 - **Her style.** Delicate and everyday, or statement and evening.
 - **Certification and care.** For diamonds, look for grading details; keep the original box and papers.
 - **Presentation.** A beautiful box and a handwritten note make the moment.
+
+**Related jewelry guides:** [pearl jewelry gifts for her](/pearl-jewelry-gifts-for-her/) and [tennis bracelet gifts for her](/tennis-bracelet-gifts-for-her/).
