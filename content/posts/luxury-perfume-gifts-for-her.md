@@ -17,7 +17,7 @@
   {
    "title": "Lancôme La Vie Est Belle: the world's favorite sweet floral",
    "product": "lancome-la-vie-est-belle",
-   "text": "One of the best-loved perfumes in the world, with more than 30,000 reviews. A warm iris-and-praline floral in the smile-shaped bottle. Rated 4.6 stars, sold by Lancôme.\n\n**For her if:** she loves warm, sweet scents."
+   "text": "A warm iris-and-praline floral in the smile-shaped bottle. Rated 4.6 stars, sold by Lancôme.\n\n**For her if:** she loves warm, sweet scents."
   },
   {
    "title": "Armani My Way: bright citrus and white flowers",
