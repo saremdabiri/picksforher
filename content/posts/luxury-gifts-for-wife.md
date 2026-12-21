@@ -125,3 +125,5 @@ That's the secret to luxury gifts for a wife: choose something she'll use or wea
 - **Check the details.** Her metal preference (yellow or white gold), her favorite scent family, and her hair type for styling tools.
 
 Still deciding? Browse our everyday [gifts for wife](/gifts-for-wife/), the [Christmas gifts for her](/luxury-christmas-gifts-for-her/) edit, or our [top 10 gifts for women 2026](/top-10-gifts-for-women-2026/).
+
+**Related:** if a bag is on her list, see our [designer handbag gifts for her](/designer-handbag-gifts-for-her/).
