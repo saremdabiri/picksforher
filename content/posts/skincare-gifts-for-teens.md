@@ -20,7 +20,7 @@
    "text": "A set of Summer Fridays minis, including the cult Jet Lag Mask, in the brand's soft-blue packaging that teens recognize instantly. Rated 4.7 stars, with 10,000+ bought in the past month, sold by Summer Fridays.\n\n**Best for:** the teen who wants the brand everyone is talking about.\n\n**Skip it if:** she already owns the full sizes."
   },
   {
-   "title": "LANEIGE Lip Sleeping Mask: the most-wanted lip product",
+   "title": "LANEIGE Lip Sleeping Mask: the overnight lip treatment",
    "product": "laneige-lip-sleeping-mask",
    "text": "The overnight berry lip mask that teens put on every wish list. A tiny jar that feels like a real beauty-counter gift. Rated 4.7 stars by more than 7,000 buyers, shipped and sold by Amazon.com.\n\n**Best for:** a stocking stuffer she'll use every night.\n\n**Skip it if:** she prefers a glossy balm; see Summer Fridays below."
   },
