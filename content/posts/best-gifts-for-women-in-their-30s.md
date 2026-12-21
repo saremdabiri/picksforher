@@ -17,7 +17,7 @@
   {
    "title": "The beauty splurge: Dyson Airwrap i.d.",
    "product": "dyson-airwrap-id",
-   "text": "Dyson's newest Airwrap connects to an app and sets up styling for her hair type. It's one of the most-wanted beauty gifts of the season, and this listing is sold by Amazon.com."
+   "text": "Dyson's newest Airwrap connects to an app and sets up styling for her hair type. This listing is sold by Amazon.com."
   },
   {
    "title": "For her busy days: Apple Watch Series 12",
@@ -67,7 +67,7 @@
   },
   {
    "q": "What are the best Christmas gifts for women in their 30s?",
-   "a": "For Christmas 2026, the most-wanted picks for women in their 30s are the Apple Watch Series 12, the Dyson Airwrap i.d., a Slip silk pillowcase and a signature perfume, plus a LEGO Botanicals bouquet as a fun extra. Turning 40 soon? See our [best gifts for women in their 40s](/best-gifts-for-women-in-their-40s/)."
+   "a": "For Christmas 2026, our top picks for women in their 30s are the Apple Watch Series 12, the Dyson Airwrap i.d., a Slip silk pillowcase and a signature perfume, plus a LEGO Botanicals bouquet as a fun extra. Turning 40 soon? See our [best gifts for women in their 40s](/best-gifts-for-women-in-their-40s/)."
   },
   {
    "q": "What do women in their 30s want for Christmas?",
