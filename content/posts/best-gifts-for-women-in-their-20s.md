@@ -96,3 +96,5 @@ Every pick was checked on November 6, 2026: in stock with Add to Cart, rated 4.4
 - **Buy beauty from the brand or Amazon.com.** Every beauty pick here is sold by Lancôme or Tatcha directly, so it's genuine.
 
 More ideas: [best gifts for women in their 30s](/best-gifts-for-women-in-their-30s/), [gifts for girlfriend](/gifts-for-girlfriend/) and [Christmas gifts for girlfriend](/christmas-gifts-for-girlfriend/).
+
+**Related:** for Christmas specifically, see [Christmas gifts for women under 25](/christmas-gifts-for-women-under-25/).
