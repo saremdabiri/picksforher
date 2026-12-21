@@ -16,7 +16,7 @@
  "listHeading": "The best luxury candle gifts for her",
  "items": [
   {
-   "title": "NEST New York Holiday 3-Wick Candle: the luxury candle gift of the season",
+   "title": "NEST New York Holiday 3-Wick Candle: a luxury holiday candle",
    "product": "nest-holiday-3-wick-candle",
    "text": "NEST's bestselling Holiday scent, a warm mix of pomegranate, mandarin, clove and Douglas fir, in a large 3-wick candle that fills a living room. The gold lid and glass vessel make it a gift that looks expensive before it's lit. Rated 4.6 stars by more than 2,500 buyers, with 700+ bought in the past month, sold by NEST New York.\n\n**Best for:** the woman who decorates early and hosts Christmas.\n\n**Skip it if:** she prefers fresh, clean scents; the Wild Mint & Eucalyptus candle below suits her better."
   },
