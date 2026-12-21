@@ -43,7 +43,7 @@
   {
    "title": "Shark CryoGlow LED face mask",
    "product": "shark-cryoglow-mask",
-   "text": "The at-home spa gift of the season: a red-light LED mask with a cooling under-eye feature. A ritual she can enjoy on the couch.\n\n**Pair it with:** a [Barefoot Dreams throw](https://www.amazon.com/dp/B0H789RCX7?tag=amirdabiri-20) for the full self-care night in."
+   "text": "An at-home spa upgrade: a red-light LED mask with a cooling under-eye feature. A ritual she can enjoy on the couch.\n\n**Pair it with:** a [Barefoot Dreams throw](https://www.amazon.com/dp/B0H789RCX7?tag=amirdabiri-20) for the full self-care night in."
   }
  ],
  "faq": [
