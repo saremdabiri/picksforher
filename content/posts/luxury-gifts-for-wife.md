@@ -48,7 +48,7 @@
     {
       "title": "The at-home spa: Shark CryoGlow LED face mask",
       "product": "shark-cryoglow-mask",
-      "text": "A red-light LED mask with under-eye cooling. It's the at-home spa gift of the season and the kind of beauty tech most women put off buying for themselves.\n\n**Best for:** the wife who loves a self-care night in."
+      "text": "A red-light LED mask with under-eye cooling. It's an at-home spa treatment she may not buy for herself.\n\n**Best for:** the wife who loves a self-care night in."
     },
     {
       "title": "The heirloom for the kitchen: Le Creuset Dutch oven",
