@@ -99,3 +99,5 @@ Every pick below was checked on Amazon on November 1, 2026: in stock, rated 4.4 
 More ideas: [Christmas gifts for wife](/christmas-gifts-for-wife/), [gifts for women who have everything](/gifts-for-women-who-have-everything/) and [luxury Christmas gifts for her](/luxury-christmas-gifts-for-her/).
 
 **Does she say she wants nothing?** See our [gifts for wife who wants nothing](/gifts-for-wife-who-wants-nothing/): useful luxuries she'll use every day.
+
+**Related:** if she recently had a baby, see our [gifts for new moms](/gifts-for-new-moms/).
