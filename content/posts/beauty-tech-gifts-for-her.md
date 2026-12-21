@@ -78,7 +78,7 @@
 }
 ---
 
-Beauty tech gifts are the luxury gifts of the season: an LED face mask, a smart hair tool or a sleek facial gadget feels like a spa visit she can repeat every night. Below are seven beauty tech gifts for her, plus two luxury serums that pair perfectly with them.
+Beauty tech makes a luxury gift: an LED face mask, a smart hair tool or a sleek facial gadget feels like a spa visit she can repeat every night. Below are seven beauty tech gifts for her, plus two luxury serums that pair perfectly with them.
 
 Every pick was checked on November 7, 2026: in stock with Add to Cart, rated 4.3 stars or higher with hundreds of reviews, and sold by the brand itself or shipped and sold by Amazon.com.
 
