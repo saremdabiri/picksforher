@@ -101,3 +101,5 @@ More ideas: [Christmas gifts for wife](/christmas-gifts-for-wife/), [gifts for w
 **Does she say she wants nothing?** See our [gifts for wife who wants nothing](/gifts-for-wife-who-wants-nothing/): useful luxuries she'll use every day.
 
 **Related:** if she recently had a baby, see our [gifts for new moms](/gifts-for-new-moms/).
+
+**Shopping for her birthday or your anniversary instead?** The same rule works all year: pick the luxury version of something she already uses. See our [designer handbag gifts for her](/designer-handbag-gifts-for-her/) for Michael Kors and Kate Spade bags and wallets, and our [spa gifts for women](/spa-gifts-for-women/) for an at-home spa night.
