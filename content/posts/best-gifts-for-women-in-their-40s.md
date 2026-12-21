@@ -17,7 +17,7 @@
   {
    "title": "The beauty splurge: Dyson Airwrap i.d.",
    "product": "dyson-airwrap-id",
-   "text": "Dyson's newest Airwrap connects to an app and sets up curls and waves for her hair type. One of the most-wanted beauty gifts of the season, sold by Amazon.com."
+   "text": "Dyson's newest Airwrap connects to an app and sets up curls and waves for her hair type. Sold by Amazon.com."
   },
   {
    "title": "The skincare icon: Estée Lauder Advanced Night Repair",
