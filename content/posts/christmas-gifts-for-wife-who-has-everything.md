@@ -36,9 +36,9 @@
    "text": "The little brown bottle that's been on vanities for decades, in the generous size she'd never treat herself to.\n\n**Best for:** the wife who already has a routine she loves. Rated 4.6 stars by 3,900+ buyers, sold by Amazon.com."
   },
   {
-   "title": "The beauty gadget everyone wants: Shark CryoGlow LED mask",
+   "title": "The beauty gadget: Shark CryoGlow LED mask",
    "product": "shark-cryoglow-mask",
-   "text": "A hands-free LED face mask with a cooling under-eye feature and preset treatment modes, the beauty-tech gift of the season.\n\n**Best for:** the wife who loves her at-home spa night. Rated 4.4 stars by 1,100+ buyers, 5K+ bought last month, sold by Amazon.com."
+   "text": "A hands-free LED face mask with a cooling under-eye feature and preset treatment modes, for an at-home spa night she can repeat.\n\n**Best for:** the wife who loves her at-home spa night. Rated 4.4 stars by 1,100+ buyers, 5K+ bought last month, sold by Amazon.com."
   },
   {
    "title": "Salon hair anywhere: Dyson Supersonic Travel",
