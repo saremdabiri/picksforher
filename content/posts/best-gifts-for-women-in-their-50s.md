@@ -123,3 +123,5 @@ Give her an upgrade to a daily ritual she already loves. For skincare, Estée La
 - **Keep tech simple.** An iPad mini or Kindle Scribe is easy to love and easy to use.
 
 More ideas: [birthday gifts for her](/birthday-gifts-for-her/), [Christmas gifts for mom](/christmas-gifts-for-mom/), [best gifts for women in their 40s](/best-gifts-for-women-in-their-40s/) and the [best Christmas gifts for women](/best-christmas-gifts-for-women/).
+
+**Related:** shopping for a grandmother or your partner's mother? See [Christmas gifts for grandma](/christmas-gifts-for-grandma/) and [Christmas gifts for your boyfriend's mom](/christmas-gifts-for-boyfriends-mom/).
