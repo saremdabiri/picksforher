@@ -1,13 +1,13 @@
 ---
 {
- "title": "FDA-Cleared LED Face Masks Compared: Shark CryoGlow vs Omnilux vs Solawave (and How to Check the Clearance)",
+ "title": "FDA-Cleared LED Face Masks: 510(k) Numbers for Shark CryoGlow, Omnilux and Solawave",
  "slug": "fda-cleared-led-face-masks",
  "pillar": "beauty",
  "date": "2026-12-16",
  "updated": "2026-12-16",
  "description": "LED face masks compared by what the FDA cleared each one for, with 510(k) numbers, wavelengths, session times, eye protection, who shouldn't use them and running costs: Shark CryoGlow, Omnilux Contour Face and Solawave.",
  "heroAlt": "A white LED face mask resting on a folded towel beside a skincare bottle",
- "keyword": "omnilux vs shark cryoglow",
+ "keyword": "fda cleared led face mask",
  "quickPicks": [
   "shark-cryoglow-fw312-amazon",
   "omnilux-contour-face",
