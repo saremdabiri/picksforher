@@ -28,7 +28,7 @@
   {
    "title": "Shark FlexStyle (Black): the styler that does it all",
    "product": "shark-flexstyle-black",
-   "text": "A dryer that twists into a styler with curling barrels, a smoothing brush and volume attachments. Loved as a more attainable alternative to an air-wrap styler.\n\n**Best for:** curls, waves and blowouts from one tool."
+   "text": "A dryer that twists into a styler with curling barrels, a smoothing brush and volume attachments. A more attainable alternative to an air-wrap styler.\n\n**Best for:** curls, waves and blowouts from one tool."
   },
   {
    "title": "Shark FlexStyle (Copper): same magic, prettier finish",
