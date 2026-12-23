@@ -4,7 +4,7 @@
  "slug": "self-care-gifts-for-women",
  "pillar": "gift-guides",
  "date": "2026-11-10",
- "description": "The best self care gifts for women in 2026: TATCHA The Water Cream, an Oura Ring 5, a TheraGun Mini, the Shark CryoGlow LED mask, a Slip silk pillowcase, the UGG Aarti robe, a Barefoot Dreams throw and the TheraFace Depuffing Wand, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best self care gifts for women in 2026: TATCHA The Water Cream, an Oura Ring 5, a TheraGun Mini, the Shark CryoGlow LED mask, a Slip silk pillowcase, the UGG Aarti robe, a Barefoot Dreams throw and the TheraFace Depuffing Wand.",
  "heroAlt": "A woman relaxing in a soft robe with a cup of tea and a candle on a cozy morning",
  "keyword": "self care gifts for women",
  "quickPicks": [

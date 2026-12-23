@@ -4,7 +4,7 @@
  "slug": "gifts-for-mom-from-daughter",
  "pillar": "gift-guides",
  "date": "2026-11-13",
- "description": "The best gifts for mom from daughter in 2026, for Christmas or her birthday: an Aura photo frame you fill with photos together, a Barefoot Dreams throw, UGG Cozy slippers, a Slip silk pillowcase, a LEGO Botanicals flower bouquet to build together and more, all rated 4.4 stars or higher on Amazon.",
+ "description": "The best gifts for mom from daughter in 2026, for Christmas or her birthday: an Aura photo frame you fill with photos together, a Barefoot Dreams throw, UGG Cozy slippers, a Slip silk pillowcase, a LEGO Botanicals flower bouquet to build together and more.",
  "heroAlt": "A mother and adult daughter's hands holding mugs beside a wrapped gift, a cozy throw and a LEGO flower bouquet on a kitchen table",
  "keyword": "gifts for mom from daughter",
  "quickPicks": [

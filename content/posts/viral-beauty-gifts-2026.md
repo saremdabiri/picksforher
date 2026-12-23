@@ -4,7 +4,7 @@
  "slug": "viral-beauty-gifts-2026",
  "pillar": "beauty",
  "date": "2026-10-17",
- "description": "The viral beauty gifts of 2026 on every Christmas wish list: the Dyson Airwrap i.d., Dyson Airstrait, Sol de Janeiro, LANEIGE Lip Sleeping Mask, Summer Fridays and Drunk Elephant Protini, all sold by Amazon or the brand.",
+ "description": "The viral beauty gifts of 2026 on every Christmas wish list: the Dyson Airwrap i.d., Dyson Airstrait, Sol de Janeiro, LANEIGE Lip Sleeping Mask, Summer Fridays and Drunk Elephant Protini.",
  "heroAlt": "A styling tool, pastel lip balms and a body cream jar arranged on a blush silk backdrop",
  "keyword": "viral beauty gifts",
  "quickPicks": [

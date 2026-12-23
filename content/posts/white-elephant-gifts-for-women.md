@@ -4,7 +4,7 @@
  "slug": "white-elephant-gifts-for-women",
  "pillar": "gift-guides",
  "date": "2026-11-05",
- "description": "The best white elephant gifts for women in 2026: 8 useful and funny picks that get stolen at gift exchanges, from a candle warmer lamp and a heated neck wrap to a wearable blanket hoodie and The Screaming Goat, all rated 4.4 stars or higher on Amazon.",
+ "description": "The best white elephant gifts for women in 2026: 8 useful and funny picks that get stolen at gift exchanges, from a candle warmer lamp and a heated neck wrap to a wearable blanket hoodie and The Screaming Goat.",
  "heroAlt": "A pile of wrapped gifts on a table at a holiday party, with a glowing candle warmer lamp and a cozy blanket hoodie unwrapped in front",
  "keyword": "white elephant gifts for women",
  "quickPicks": [

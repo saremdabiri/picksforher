@@ -5,7 +5,7 @@
  "pillar": "gift-guides",
  "date": "2026-10-24",
  "updated": "2026-11-17",
- "description": "The best Christmas gifts for teenage girls in 2026, for ages 12-14, 14-16 and 16-18: Shark FlexStyle, UGG Tazz II, Sol de Janeiro, Glow Recipe, LANEIGE, Beats Solo 4, AirPods 5 and more, all rated 4.4 stars or higher on Amazon.",
+ "description": "The best Christmas gifts for teenage girls in 2026, for ages 12-14, 14-16 and 16-18: Shark FlexStyle, UGG Tazz II, Sol de Janeiro, Glow Recipe, LANEIGE, Beats Solo 4, AirPods 5 and more.",
  "heroAlt": "A wrapped gift with a pink ribbon beside an instant camera, headphones and a lip mask",
  "keyword": "christmas gifts for teenage girls",
  "quickPicks": [

@@ -4,7 +4,7 @@
  "slug": "skincare-gifts-for-teens",
  "pillar": "gift-guides",
  "date": "2026-11-17",
- "description": "The best skincare gifts for teens in 2026: TATCHA The Dewy Skin Cream, Summer Fridays Jet Lag Essentials and Lip Butter Balm, Glow Recipe Dew Drops, LANEIGE Lip Sleeping Mask, Sol de Janeiro and a Slip silk pillowcase, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best skincare gifts for teens in 2026: TATCHA The Dewy Skin Cream, Summer Fridays Jet Lag Essentials and Lip Butter Balm, Glow Recipe Dew Drops, LANEIGE Lip Sleeping Mask, Sol de Janeiro and a Slip silk pillowcase.",
  "heroAlt": "Pastel skincare bottles and jars arranged on a vanity in soft light",
  "keyword": "skincare gifts for teens",
  "quickPicks": [

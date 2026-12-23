@@ -4,7 +4,7 @@
  "slug": "gifts-for-women-who-love-to-cook",
  "pillar": "gift-guides",
  "date": "2026-11-09",
- "description": "The best gifts for women who love to cook in 2026: a KitchenAid Artisan stand mixer, Staub and Le Creuset Dutch ovens, an All-Clad D3 set, a Shun chef's knife, a Vitamix and a Breville espresso machine, all from Amazon.com and rated 4.4 stars or higher.",
+ "description": "The best gifts for women who love to cook in 2026: a KitchenAid Artisan stand mixer, Staub and Le Creuset Dutch ovens, an All-Clad D3 set, a Shun chef's knife, a Vitamix and a Breville espresso machine.",
  "heroAlt": "A woman smiling in a bright kitchen as she lifts the lid off an enameled Dutch oven next to a stand mixer",
  "keyword": "gifts for women who love to cook",
  "quickPicks": [

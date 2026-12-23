@@ -4,7 +4,7 @@
  "slug": "gifts-for-mom-who-has-everything",
  "pillar": "gift-guides",
  "date": "2026-11-08",
- "description": "The best gifts for mom who has everything in 2026: an Aura digital photo frame the whole family fills, a Slip silk pillowcase, a Barefoot Dreams throw, LEGO Botanicals flowers that never wilt and more, all rated 4.4 stars or higher on Amazon.",
+ "description": "The best gifts for mom who has everything in 2026: an Aura digital photo frame the whole family fills, a Slip silk pillowcase, a Barefoot Dreams throw, LEGO Botanicals flowers that never wilt and more.",
  "heroAlt": "A digital photo frame showing family photos beside a cozy throw, silk pillowcase, slippers and a LEGO flower bouquet on a living room side table",
  "keyword": "gifts for mom who has everything",
  "quickPicks": [

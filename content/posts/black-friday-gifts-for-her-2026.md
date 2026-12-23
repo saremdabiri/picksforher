@@ -5,7 +5,7 @@
  "pillar": "gift-guides",
  "date": "2026-10-27",
  "updated": "2026-11-28",
- "description": "The best Black Friday gifts for her in 2026, checked November 28: the Shark CryoGlow LED mask and Barefoot Dreams throw with Black Friday deals, UGG Tasman II (6K+ bought last month), Lancôme Idôle, a Le Creuset Dutch oven, LEGO Botanicals and the Apple Watch Series 12, all rated 4.4 stars or higher.",
+ "description": "The best Black Friday gifts for her in 2026, checked November 28: the Shark CryoGlow LED mask and Barefoot Dreams throw with Black Friday deals, UGG Tasman II (6K+ bought last month), Lancôme Idôle, a Le Creuset Dutch oven, LEGO Botanicals and the Apple Watch Series 12.",
  "heroAlt": "Gifts wrapped in blush paper with gold ribbon beside a perfume bottle, a hair styler and a cashmere-soft throw",
  "keyword": "black friday gifts for her 2026",
  "quickPicks": [

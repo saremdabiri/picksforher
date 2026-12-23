@@ -4,7 +4,7 @@
  "slug": "coffee-gifts-for-her",
  "pillar": "gift-guides",
  "date": "2026-11-16",
- "description": "The best coffee gifts for her in 2026: the Breville Barista Express and Barista Pro, a De'Longhi Magnifica Duo, a Nespresso Vertuo Pop+ Deluxe, a Fellow Stagg EKG Pro kettle and a Le Creuset French press, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best coffee gifts for her in 2026: the Breville Barista Express and Barista Pro, a De'Longhi Magnifica Duo, a Nespresso Vertuo Pop+ Deluxe, a Fellow Stagg EKG Pro kettle and a Le Creuset French press.",
  "heroAlt": "A woman holding a latte in a cozy kitchen with an espresso machine behind her",
  "keyword": "coffee gifts for her",
  "quickPicks": [

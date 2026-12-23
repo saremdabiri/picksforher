@@ -5,7 +5,7 @@
  "pillar": "gift-guides",
  "updated": "2026-11-18",
  "date": "2026-11-11",
- "description": "The best luxury candle gifts for her in 2026: NEST New York Holiday and Wild Mint & Eucalyptus candles, Capri Blue Volcano, NEST and Capri Blue reed diffusers, Maison Margiela Replica By the Fireplace and a candle warmer lamp, all rated 4.5 stars or higher on Amazon.",
+ "description": "The best luxury candle gifts for her in 2026: NEST New York Holiday and Wild Mint & Eucalyptus candles, Capri Blue Volcano, NEST and Capri Blue reed diffusers, Maison Margiela Replica By the Fireplace and a candle warmer lamp.",
  "heroAlt": "A lit candle glowing on a table in a cozy room with soft holiday lights",
  "keyword": "luxury candle gifts for her",
  "quickPicks": [

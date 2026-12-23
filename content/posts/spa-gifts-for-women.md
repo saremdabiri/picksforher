@@ -4,7 +4,7 @@
  "slug": "spa-gifts-for-women",
  "pillar": "gift-guides",
  "date": "2026-11-14",
- "description": "The best spa gifts for women in 2026: a Cloud Massage shiatsu foot massager, the TheraGun Relief, the UGG Aarti robe, TATCHA Water Cream, Sol de Janeiro Bum Bum Cream and more luxury pamper gifts for an at-home spa night, all rated 4.4 stars or higher on Amazon.",
+ "description": "The best spa gifts for women in 2026: a Cloud Massage shiatsu foot massager, the TheraGun Relief, the UGG Aarti robe, TATCHA Water Cream, Sol de Janeiro Bum Bum Cream and more luxury pamper gifts for an at-home spa night.",
  "heroAlt": "A relaxing bath with candles, a folded towel and a wooden bath tray",
  "keyword": "spa gifts for women",
  "quickPicks": [

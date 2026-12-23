@@ -4,7 +4,7 @@
  "slug": "christmas-candle-gift-sets",
  "pillar": "gift-guides",
  "date": "2026-11-24",
- "description": "The best christmas candle gift sets for 2026: the NEST New York Holiday candle and diffuser set, NEST Holiday 3-wick, classic and votive candles, the NEST Holiday reed diffuser, and Capri Blue Volcano candles, all rated 4.6 stars or higher on Amazon.",
+ "description": "The best christmas candle gift sets for 2026: the NEST New York Holiday candle and diffuser set, NEST Holiday 3-wick, classic and votive candles, the NEST Holiday reed diffuser, and Capri Blue Volcano candles.",
  "heroAlt": "Lit holiday candles glowing beside wrapped Christmas gifts and pine branches",
  "keyword": "christmas candle gift sets",
  "quickPicks": [
