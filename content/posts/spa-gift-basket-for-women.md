@@ -4,7 +4,7 @@
  "slug": "spa-gift-basket-for-women",
  "pillar": "gift-guides",
  "date": "2026-11-24",
- "description": "",
+ "description": "Build a spa gift basket for her: an UGG Aarti robe, an OSEA body care set, L'Occitane almond shower oil, Sol de Janeiro Bum Bum Cream, Aesop hand wash, ELEMIS facial oil, a HERBIVORE bath soak and a bathtub tray.",
  "heroAlt": "A relaxing bath with a wooden tray, a candle and folded towels",
  "keyword": "spa gift basket for women",
  "quickPicks": [
@@ -20,14 +20,14 @@
    "text": "A soft, plush UGG robe that makes every bath feel like a hotel spa. Fold it into the bottom of the basket and build everything else on top.\n\n**Best for:** the base of a luxury spa gift basket.\n\n**Skip it if:** she already lives in a favorite robe."
   },
   {
-   "title": "",
-   "product": "",
-   "text": "Four of OSEA's best-selling clean body care products in one travel-friendly set, made for deep hydration. It's a complete bath gift set on its own.\n\n**Best for:** a gift that's ready to give without building a basket.\n\n**Skip it if:** she prefers strong fragrances; OSEA is subtle."
+   "title": "OSEA Bodycare Set: the ready-made bath gift",
+   "product": "osea-bodycare-bestsellers-set",
+   "text": "Four OSEA clean body care products in one travel-friendly set, made for deep hydration. It's a complete bath gift set on its own.\n\n**Best for:** a gift that's ready to give without building a basket.\n\n**Skip it if:** she prefers strong fragrances; OSEA is subtle."
   },
   {
-   "title": "",
+   "title": "L'Occitane Almond Shower Oil: the shower step",
    "product": "loccitane-almond-shower-oil",
-   "text": "L'Occitane's famous shower oil turns into a milky lather and leaves skin soft, with a warm almond scent. It's the bottle that makes a basket look French.\n\n**Best for:** every spa basket.\n\n**Skip it if:** she only takes baths; the Herbivore soak is the bath pick."
+   "text": "L'Occitane's almond shower oil turns into a milky lather and leaves skin soft, with a warm almond scent. It's the bottle that makes a basket look French.\n\n**Best for:** every spa basket.\n\n**Skip it if:** she only takes baths; the Herbivore soak is the bath pick."
   },
   {
    "title": "Sol de Janeiro Bum Bum Cream: the viral body cream",
@@ -70,7 +70,7 @@
   },
   {
    "q": "Are these spa basket products sold by the brand or Amazon?",
-   "a": "Yes. Every pick on this page was sold by Amazon.com or by the brand itself (OSEA, Aesop, ELEMIS, Sol de Janeiro, HERBIVORE, ROYAL CRAFT WOOD) when we checked, which matters for beauty products."
+   "a": "Check the 'Sold by' line on each listing before you order. For beauty products, buy from the brand's own store (OSEA, Aesop, ELEMIS, Sol de Janeiro, HERBIVORE) or from Amazon itself, not a third-party seller."
   }
  ],
  "pinTag": "Spa Gift Basket for Women",

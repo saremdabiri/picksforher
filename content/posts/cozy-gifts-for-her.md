@@ -73,7 +73,7 @@
   },
   {
    "q": "Are UGG slippers a good gift?",
-   "a": "Yes. The UGG Tasman II and Coquette are among Amazon's best-selling slippers with thousands of 4.6-4.7 star ratings. Check her size, and buy listings shipped and sold by Amazon.com for easy returns."
+   "a": "Yes, if you know her size. The UGG Tasman II and Coquette are classic sheepskin slippers she can wear every day. Check UGG's size chart, and keep the gift receipt in case she needs to exchange them."
   },
   {
    "q": "What is the best luxury gift for someone who is always cold?",

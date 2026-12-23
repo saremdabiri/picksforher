@@ -4,7 +4,7 @@
  "slug": "christmas-gifts-for-women-under-25",
  "pillar": "gift-guides",
  "date": "2026-11-24",
- "description": "",
+ "description": "Christmas gifts for women under 25 dollars: the LANEIGE Lip Sleeping Mask, a LEGO Botanicals Mini Orchid, a neck reading light, a Burt's Bees gift set, under-eye patches, shower steamers, book socks and more.",
  "heroAlt": "Small wrapped Christmas gifts beside a lip mask jar, a LEGO orchid and cozy socks on a soft blanket",
  "keyword": "christmas gifts for women under 25",
  "quickPicks": [

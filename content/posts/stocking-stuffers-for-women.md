@@ -16,9 +16,9 @@
  "listHeading": "The best stocking stuffers for women",
  "items": [
   {
-   "title": "The viral bestseller: LANEIGE Lip Sleeping Mask",
+   "title": "The overnight lip treat: LANEIGE Lip Sleeping Mask",
    "product": "laneige-lip-sleeping-mask",
-   "text": "The overnight lip mask that took over TikTok, and still one of the best-selling beauty items on all of Amazon, with tens of thousands bought every month. Sold by Amazon.com."
+   "text": "An overnight lip mask in a small pot: she applies it before bed and wakes up to softer lips. It fits in any stocking."
   },
   {
    "title": "Her new signature scent: Sol de Janeiro Cheirosa mist",

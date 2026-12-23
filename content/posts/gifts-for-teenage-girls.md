@@ -38,7 +38,7 @@
   {
    "title": "The stocking stuffer she'll use nightly: LANEIGE Lip Sleeping Mask",
    "product": "laneige-lip-sleeping-mask",
-   "text": "The cult-favorite overnight lip mask, rated 4.7 stars from more than 7,000 reviews and sold by Amazon.com."
+   "text": "An overnight lip mask in a small pot that fits any stocking. She puts it on before bed and wakes up to softer lips."
   },
   {
    "title": "Headphones for school and the bus: Beats Solo 4",
@@ -64,7 +64,7 @@
  "faq": [
   {
    "q": "What are the best Christmas gifts for teenage girls in 2026?",
-   "a": "Beauty and tech lead: the Shark FlexStyle, UGG Tazz II, Sol de Janeiro Cheirosa mist, Glow Recipe Watermelon Dew Drops, LANEIGE Lip Sleeping Mask, Beats Solo 4 and AirPods 5, all rated 4.4 stars or higher."
+   "a": "Beauty and tech lead: the Shark FlexStyle, UGG Tazz II, Sol de Janeiro Cheirosa mist, Glow Recipe Watermelon Dew Drops, LANEIGE Lip Sleeping Mask, Beats Solo 4 and AirPods 5."
   },
   {
    "q": "What is a good Christmas gift for a 14 to 16 year old girl?",

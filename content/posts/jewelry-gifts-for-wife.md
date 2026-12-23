@@ -71,7 +71,7 @@
   },
   {
    "q": "Where is it safe to buy jewelry on Amazon?",
-   "a": "Buy from listings sold by Amazon.com or by the brand itself. Every pick in this guide is sold by Amazon.com, The Pearl Source or Kendra Scott Authorized; check the seller line again before you order."
+   "a": "Check the 'Sold by' line before you order and buy from Amazon itself or from the brand's own or authorized store. Sellers can change, so check it again on the day you buy."
   }
  ],
  "pinTag": "Jewelry Gifts for Wife",

@@ -27,7 +27,7 @@
   {
    "title": "Her new day cream: ELEMIS Pro-Collagen Marine Cream",
    "product": "elemis-pro-collagen-cream",
-   "text": "ELEMIS's bestselling moisturizer, now with SPF 30, in a luxe jar. Over 7,000 bought last month and sold by ELEMIS Skincare."
+   "text": "ELEMIS's Pro-Collagen Marine Cream, a daily moisturizer with SPF 30 in a luxe jar, so her morning routine gets one step shorter."
   },
   {
    "title": "A signature scent: Maison Margiela Replica Bubble Bath",

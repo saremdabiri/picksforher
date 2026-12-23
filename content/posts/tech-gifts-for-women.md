@@ -66,7 +66,7 @@
   },
   {
    "q": "Is an LED face mask a good Christmas gift?",
-   "a": "It's one of the most-bought beauty gadgets this season. The Shark CryoGlow is sold by Amazon.com and rated 4.4 stars; check the brand's directions for use."
+   "a": "It can be, if she's interested in at-home skincare. The Shark CryoGlow combines LED light with cooling; check the brand's directions for use and any warnings before you give it."
   },
   {
    "q": "What tech gift is good for a woman who has everything?",

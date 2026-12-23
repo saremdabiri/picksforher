@@ -52,7 +52,7 @@
   {
    "title": "The stocking stuffer: Summer Fridays Lip Butter Balm",
    "product": "summer-fridays-lip-butter-balm",
-   "text": "The cult lip balm with 10,000+ bought last month. Small but always a hit."
+   "text": "A rich lip butter balm in a squeeze tube that lives in her bag. Small, but she'll use it every day."
   },
   {
    "title": "For cozy nights: UGG Tasman slippers",

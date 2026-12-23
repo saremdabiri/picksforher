@@ -68,7 +68,7 @@
   },
   {
    "q": "Which LED face masks are worth it?",
-   "a": "Many LED masks on Amazon have few reviews or ratings below 4.3 stars, so we only included the Shark CryoGlow, which is well reviewed, a top seller and shipped and sold by Amazon.com."
+   "a": "Look for a mask with FDA 510(k) clearance and clear directions for use. On this page we include the Shark CryoGlow; our FDA-cleared LED face masks guide compares cleared masks by their 510(k) numbers."
   },
   {
    "q": "Are these beauty gifts from trusted sellers?",

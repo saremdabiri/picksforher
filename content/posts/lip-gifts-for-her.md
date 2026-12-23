@@ -77,7 +77,7 @@
   },
   {
    "q": "Where should I buy luxury lip products online?",
-   "a": "Buy from listings shipped and sold by Amazon.com or by the brand itself, like every pick on this page, to avoid fakes and old stock."
+   "a": "Check the 'Sold by' line before you order and choose the brand's own store or Amazon itself as the seller. Third-party listings of luxury lip products can be old stock or fakes."
   }
  ]
 }

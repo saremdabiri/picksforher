@@ -33,7 +33,7 @@
   {
    "title": "For the traveler: Summer Fridays Jet Lag Essentials",
    "product": "summer-fridays-jet-lag-essentials",
-   "text": "Four travel-size Summer Fridays bestsellers, including the Jet Lag Mask and eye patches, sized for a carry-on.\n\n**Best for:** a woman who flies often or loves trying new skincare. **Skip it if:** she's loyal to one skincare brand."
+   "text": "Four travel-size Summer Fridays skincare products, including the Jet Lag Mask and eye patches, sized for a carry-on.\n\n**Best for:** a woman who flies often or loves trying new skincare. **Skip it if:** she's loyal to one skincare brand."
   },
   {
    "title": "For the fragrance lover: Valentino Born in Roma Donna",
@@ -73,7 +73,7 @@
   {
    "title": "For the holiday-scent fan: NEST New York Holiday 3-Wick Candle",
    "product": "nest-holiday-3-wick-candle",
-   "text": "NEST's bestselling Holiday scent, with pomegranate, mandarin, clove and pine, in a large 3-wick candle.\n\n**Best for:** a woman who decorates for the season. **Skip it if:** she doesn't like scented candles."
+   "text": "NEST's Holiday scent, with pomegranate, mandarin, clove and pine, in a large 3-wick candle.\n\n**Best for:** a woman who decorates for the season. **Skip it if:** she doesn't like scented candles."
   },
   {
    "title": "For the home cook: Le Creuset Signature Dutch Oven (6.5 qt)",
