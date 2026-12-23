@@ -17,7 +17,7 @@
   {
    "title": "The viral favorite: Sol de Janeiro body mist",
    "product": "sol-de-janeiro-cheirosa-mist",
-   "text": "Tens of thousands bought in the past month. The warm, beachy scent everyone's talking about. Add the [Bum Bum Cream](https://www.amazon.com/dp/B01EXQ582Q?tag=amirdabiri-20) for a set."
+   "text": "Tens of thousands bought in the past month. The warm, beachy scent everyone's talking about. Add the [Bum Bum Cream](https://www.amazon.com/dp/B01EXQ582Q?tag=picksforher-20) for a set."
   },
   {
    "title": "The cult moisturizer: TATCHA The Water Cream",

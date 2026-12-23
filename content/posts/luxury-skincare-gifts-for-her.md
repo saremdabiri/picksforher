@@ -23,7 +23,7 @@
   {
    "title": "ELEMIS Pro-Collagen Marine Cream SPF 30",
    "product": "elemis-pro-collagen-cream",
-   "text": "ELEMIS's bestselling day cream, beautifully textured and with SPF built in. Sold directly by ELEMIS.\n\n**New to ELEMIS?** The [Way to Glow kit](https://www.amazon.com/dp/B0DDSZWZY4?tag=amirdabiri-20) is a lovely three-piece introduction."
+   "text": "ELEMIS's bestselling day cream, beautifully textured and with SPF built in. Sold directly by ELEMIS.\n\n**New to ELEMIS?** The [Way to Glow kit](https://www.amazon.com/dp/B0DDSZWZY4?tag=picksforher-20) is a lovely three-piece introduction."
   },
   {
    "title": "Lancôme Génifique Ultimate serum",
@@ -43,7 +43,7 @@
   {
    "title": "Shark CryoGlow LED face mask",
    "product": "shark-cryoglow-mask",
-   "text": "An at-home spa upgrade: a red-light LED mask with a cooling under-eye feature. A ritual she can enjoy on the couch.\n\n**Pair it with:** a [Barefoot Dreams throw](https://www.amazon.com/dp/B0H789RCX7?tag=amirdabiri-20) for the full self-care night in."
+   "text": "An at-home spa upgrade: a red-light LED mask with a cooling under-eye feature. A ritual she can enjoy on the couch.\n\n**Pair it with:** a [Barefoot Dreams throw](https://www.amazon.com/dp/B0H789RCX7?tag=picksforher-20) for the full self-care night in."
   }
  ],
  "faq": [
