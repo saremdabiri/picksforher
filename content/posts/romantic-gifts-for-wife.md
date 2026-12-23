@@ -4,7 +4,7 @@
  "slug": "romantic-gifts-for-wife",
  "pillar": "gift-guides",
  "date": "2026-11-10",
- "description": "The best romantic gifts for wife in 2026: an Aura digital photo frame loaded with your photos, lab-grown diamond studs, a Swarovski Una Angelic necklace, Viktor&Rolf Flowerbomb, a Slip silk pillowcase, the UGG Aarti robe and a Pandora Moments bracelet, all rated 4.6 stars or higher on Amazon.",
+ "description": "The best romantic gifts for wife in 2026: an Aura digital photo frame loaded with your photos, lab-grown diamond studs, a Swarovski Una Angelic necklace, Viktor&Rolf Flowerbomb, a Slip silk pillowcase, the UGG Aarti robe and a Pandora Moments bracelet, with who each gift suits best.",
  "heroAlt": "A woman smiling as she opens a small jewelry box beside a digital photo frame showing a couple's wedding photo",
  "keyword": "romantic gifts for wife",
  "quickPicks": [
