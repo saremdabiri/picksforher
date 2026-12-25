@@ -4,7 +4,7 @@
   "slug": "luxury-gifts-for-wife",
   "pillar": "gift-guides",
   "date": "2026-10-29",
-  "updated": "2026-11-07",
+  "updated": "2026-12-25",
   "description": "Don't let her see this list. 10 luxury gifts for your wife in 2026: lab-grown diamond studs, a Dyson Supersonic, Valentino Born in Roma, a Le Creuset and more she'd never buy herself.",
   "heroAlt": "A small velvet jewelry box and a gift wrapped in blush paper on a marble dresser",
   "keyword": "luxury gifts for wife",
@@ -23,7 +23,7 @@
     {
       "title": "The red-carpet sparkle: Swarovski Una Angelic necklace",
       "product": "swarovski-una-angelic",
-      "text": "A full circle of brilliant Swarovski crystal. It's the statement piece for holiday parties and date nights.\n\n**Best for:** the wife who loves to dress up."
+      "text": "A full circle of brilliant Swarovski crystal. It's the statement piece for date nights, a Valentine's dinner out or a party.\n\n**Best for:** the wife who loves to dress up."
     },
     {
       "title": "The daily luxury: Dyson Supersonic Nural",
@@ -80,8 +80,8 @@
       "a": "Jewelry is the classic choice because it lasts a lifetime, and diamond studs are the piece she'll wear most. See our [anniversary gifts for wife](/anniversary-gifts-for-wife/) guide for more."
     },
     {
-      "q": "What luxury gift should I get my wife for Christmas 2026?",
-      "a": "For Christmas, lab-grown diamond studs, the Dyson Supersonic Nural and Valentino Born in Roma are the standouts on this list. Our [Christmas gifts for wife](/christmas-gifts-for-wife/) list adds ideas at every budget."
+      "q": "What luxury gift should I get my wife for Valentine's Day?",
+      "a": "The most romantic picks on this list are a signature scent like Valentino Born in Roma and the Swarovski Una Angelic necklace for a dinner out; choose the diamond studs if your anniversary falls close to it. Valentine's Day 2027 is Sunday, February 14, so check the delivery estimate on the retailer's page before you order. Our [romantic gifts for wife](/romantic-gifts-for-wife/) guide has more ideas."
     },
     {
       "q": "Do you list prices?",
@@ -121,7 +121,7 @@ That's the secret to luxury gifts for a wife: choose something she'll use or wea
 
 - **Choose something she'll use often.** Jewelry she wears daily, a hair tool she uses every morning, a scent she reaches for.
 - **Upgrade, don't duplicate.** The flagship version of something she already loves lands better than a novelty.
-- **Think about the occasion.** Jewelry suits an anniversary or a big birthday; fragrance, a throw or silk make lovely second gifts at Christmas.
+- **Think about the occasion.** Jewelry suits an anniversary or a big birthday; a signature scent or a necklace suits Valentine's Day; a throw or silk makes a lovely second gift for any occasion.
 - **Check the details.** Her metal preference (yellow or white gold), her favorite scent family, and her hair type for styling tools.
 
 Still deciding? Browse our everyday [gifts for wife](/gifts-for-wife/), the [Christmas gifts for her](/luxury-christmas-gifts-for-her/) edit, or our [top 10 gifts for women 2026](/top-10-gifts-for-women-2026/).
